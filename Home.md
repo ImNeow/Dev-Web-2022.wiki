@@ -1,30 +1,31 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
+# Dev Web - Groupe [13] - Projet [Jaune 2]
 
 ## Membres du groupe
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-[nom étud 1] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
+Tommy Riquet | [ImNeow](https://github.com/ImNeow) | [Lien US] | [Lien US] 
+Quentin Laruelle | [QuentinLaruelle](https://github.com/QuentinLaruelle) | [Lien US] | [Lien US] 
+Marina Quadu | [mquadu](https://github.com/mquadu) | [Lien US] | [Lien US] 
+Kevin Keurvels | [KeviinKeurvels](https://github.com/KeviinKeurvels) | [Lien US] | [Lien US] 
 
 
-## Description du projet
+## Description
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
+Nous allons faire le site web de la librairie Jaune 2 à Wavre, ainsi que la gestion de la base de données et les comptes clients
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
-* ... 
+* Backend : Node JS
+* Frontend : React, CSS, HTML
 
 ## Site du projet
 
 [Accès au site du projet](https://url_to_fill)
 
+## Points fort du projet
 
+[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]
 
 ## Liens vers les outils
 
@@ -32,6 +33,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 * [Gestionnaire de temps](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ... 
+
 
 # Organisation du groupe
 
