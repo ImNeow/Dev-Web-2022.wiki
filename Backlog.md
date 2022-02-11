@@ -1,6 +1,7 @@
 # Liste des utilisateurs
 
 * Administrateur : [Explication du métier]
+Saenen Cédric
 
 * Utilisateur enregistré : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
 
