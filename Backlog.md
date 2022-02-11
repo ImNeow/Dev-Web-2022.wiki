@@ -12,7 +12,16 @@
 
 [Pour les US persos : Indiquer le nom de l'étudiant responsable]
 
-1. [En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue]](https://github.com/EphecLLN/Dev-Web-2022/wiki/US-X-:-En-tant-que-%5B...%5D-je-souhaite-%5B...%5D-afin-de-%5B...%5D--(Template)) 
-2. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
-3. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
-4. ... 
+1. En tant qu'utilisateur, je souhaite pouvoir identifier directement la nature du magasin afin d'être certain d'avoir trouvé le site que je cherche
+2. En tant qu'utilisateur , je souhaite voir des informations concernant le magasin afin de savoir où il se situe, comment le joindre etc...
+3. En tant qu'utilisateur non connecté, je souhaite pouvoir me créer un compte afin de consulter l'historique de mes derniers achats
+4. En tant qu'utilisateur connecté , je souhaite pouvoir consulter mon historique d'achats afin de consulter de ce que j'ai déjà acheter
+5. En tant qu'utilisateur , je souhaite avoir une page pour consulter les mangas de la librairie 
+6. En tant qu'utilisateur , je souhaite avoir une page pour consulter les BDs de la librairie 
+7. En tant qu'utilisateur , je souhaite avoir une page pour consulter les comics de la librairie 
+8. En tant qu'utilisateur , je souhaite avoir une page pour consulter les objets de la librairie 
+9. En tant qu'utilisateur , je souhaite consulter les collectors vendus sur Ebay depuis le site afin d'avoir une vue centralisée du stock collector.
+10. En tant qu'utilisateur , je souhaite pouvoir voir des photos du magasin afin de savoir à quoi ressemble le magasin
+11. En tant qu'utilisateur , je souhaite pouvoir m'inscrire à une newsletter afin de rester au courant de l'actualité BD  
+12. En tant qu'administrateur , je souhaite pouvoir écrire un message qui sera envoyé à tous les abonnés de la newsletter afin de les informer des dernières nouveautés
+
