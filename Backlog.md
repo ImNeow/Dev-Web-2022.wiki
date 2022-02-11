@@ -23,7 +23,8 @@ Saenen Cédric
 1. En tant qu'utilisateur , je souhaite avoir une page pour consulter les comics de la librairie 
 1. En tant qu'utilisateur , je souhaite avoir une page pour consulter les objets de la librairie 
 1. En tant qu'utilisateur , je souhaite consulter les collectors vendus sur Ebay depuis le site afin d'avoir une vue centralisée du stock collector.
-1. En tant qu'utilisateur , je souhaite consulter la disponibilité d'un manga/BD/Comic/Objet afin de pouvoir aller l'acheter en magasin
+1. En tant qu'utilisateur , je souhaite consulter la disponibilité d'un BD/Manga/Comic/Objet afin de pouvoir aller l'acheter en magasin
+1. En tant qu'utilisateur , je souhaite pouvoir filtrer la liste BDs/Mangas/Comics/Objets de la librairie afin de cibler la recherche
 1. En tant qu'utilisateur , je souhaite pouvoir voir des photos du magasin afin de savoir à quoi ressemble le magasin
 1. En tant qu'utilisateur , je souhaite pouvoir m'inscrire à une newsletter afin de rester au courant de l'actualité BD  
 1. En tant qu'administrateur , je souhaite pouvoir écrire un message qui sera envoyé à tous les abonnés de la newsletter afin de les informer des dernières nouveautés
