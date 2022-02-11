@@ -14,6 +14,7 @@ Saenen Cédric
 [Pour les US persos : Indiquer le nom de l'étudiant responsable]
 
 1. En tant qu'utilisateur, je souhaite pouvoir identifier directement la nature du magasin afin d'être certain d'avoir trouvé le site que je cherche
+2. En tant qu'utilisateur , je souhaite me déplacer dans les différentes pages proposées à l'aide de la barre de navigation afin d'avoir accès à l'entièreté du site 
 2. En tant qu'utilisateur , je souhaite voir des informations concernant le magasin afin de savoir où il se situe, comment le joindre etc...
 3. En tant qu'utilisateur non connecté, je souhaite pouvoir me créer un compte afin de consulter l'historique de mes derniers achats
 4. En tant qu'utilisateur connecté , je souhaite pouvoir consulter mon historique d'achats afin de consulter de ce que j'ai déjà acheter
