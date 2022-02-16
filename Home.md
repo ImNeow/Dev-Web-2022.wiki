@@ -25,7 +25,8 @@ Nous allons faire le site web de la librairie Jaune 2 à Wavre, ainsi que la ges
 
 ## Points fort du projet
 
-[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]
+-Affichage d'un preview de quelques pages de la BD 
+-Visite en VR de la boutique
 
 ## Liens vers les outils
 
