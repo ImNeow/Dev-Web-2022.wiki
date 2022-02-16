@@ -21,7 +21,7 @@ Nous allons faire le site web de la librairie Jaune 2 à Wavre, ainsi que la ges
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill)
+[Jaune 2](https://www.jaune.be/)
 
 ## Points fort du projet
 
