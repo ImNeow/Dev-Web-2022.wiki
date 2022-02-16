@@ -38,9 +38,9 @@ Nous allons faire le site web de la librairie Jaune 2 à Wavre, ainsi que la ges
 
 # Organisation du groupe
 ### Réunion
-Notre groupe s'est organisé pour faire au minimum une réunion / semaine, le mercredi après-midi afin de constater l'évolution de chacun et de confronter d'éventuels problèmes.  
+Notre groupe s'est organisé pour faire au minimum une réunion / semaine, le mercredi après-midi afin de constater l'évolution de chacun et de confronter d'éventuels problèmes. Une réunion le vendredi après-midi est aussi de temps en temps organisée.
 ### Communications
-Nous utilisons le Logiciel Microsoft Teams pour communiquer, dans un groupe crée pour l'occasion.
+Nous utilisons le logiciel Microsoft Teams pour communiquer, dans un groupe crée pour l'occasion.
 
 
 # Outils utilisés
