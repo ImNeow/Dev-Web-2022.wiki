@@ -21,7 +21,7 @@
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-|              |                       |                    |
+|     10/02         |       Prise de Contact/Demandes                |         /           |
 |              |                       |                    |
 |              |                       |                    |
 
