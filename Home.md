@@ -4,10 +4,10 @@
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-Tommy Riquet | [ImNeow](https://github.com/ImNeow) | [Lien US] | [Lien US] 
-Quentin Laruelle | [QuentinLaruelle](https://github.com/QuentinLaruelle) | [Lien US] | [Lien US] 
-Marina Quadu | [mquadu](https://github.com/mquadu) | [Lien US] | [Lien US] 
-Kevin Keurvels | [KeviinKeurvels](https://github.com/KeviinKeurvels) | [Lien US] | [Lien US] 
+Tommy Riquet | [ImNeow](https://github.com/ImNeow) | [Page 'à Propos'](https://github.com/ImNeow/Dev-Web-2022/wiki/Backlog#-tommy-riquet-en-tant-quutilisateur--je-souhaite-voir-des-informations-concernant-le-magasin-afin-de-savoir-o%C3%B9-il-se-situe-comment-le-joindre-etc) | [Barre de navigation](https://github.com/ImNeow/Dev-Web-2022/wiki/Backlog#-kevin-keurvels-en-tant-quutilisateur--je-souhaite-me-d%C3%A9placer-dans-les-diff%C3%A9rentes-pages-propos%C3%A9es-%C3%A0-laide-de-la-barre-de-navigation-afin-davoir-acc%C3%A8s-%C3%A0-lenti%C3%A8ret%C3%A9-du-site-) 
+Quentin Laruelle | [QuentinLaruelle](https://github.com/QuentinLaruelle) | [Photos Magasin](https://github.com/ImNeow/Dev-Web-2022/wiki/Backlog#-quentin-laruelle-en-tant-quutilisateur--je-souhaite-pouvoir-voir-des-photos-du-magasin-afin-de-savoir-%C3%A0-quoi-ressemble-le-magasin) | [Page BD](https://github.com/ImNeow/Dev-Web-2022/wiki/Backlog#-marina-quadu-en-tant-quutilisateur--je-souhaite-avoir-une-page-pour-consulter-les-bds-de-la-librairie-)
+Marina Quadu | [mquadu](https://github.com/mquadu) | [Page BD](https://github.com/ImNeow/Dev-Web-2022/wiki/Backlog#-marina-quadu-en-tant-quutilisateur--je-souhaite-avoir-une-page-pour-consulter-les-bds-de-la-librairie-) | [Page 'à Propos'](https://github.com/ImNeow/Dev-Web-2022/wiki/Backlog#-tommy-riquet-en-tant-quutilisateur--je-souhaite-voir-des-informations-concernant-le-magasin-afin-de-savoir-o%C3%B9-il-se-situe-comment-le-joindre-etc) 
+Kevin Keurvels | [KeviinKeurvels](https://github.com/KeviinKeurvels) | [Barre de navigation](https://github.com/ImNeow/Dev-Web-2022/wiki/Backlog#-kevin-keurvels-en-tant-quutilisateur--je-souhaite-me-d%C3%A9placer-dans-les-diff%C3%A9rentes-pages-propos%C3%A9es-%C3%A0-laide-de-la-barre-de-navigation-afin-davoir-acc%C3%A8s-%C3%A0-lenti%C3%A8ret%C3%A9-du-site-) | [Photos Magasin](https://github.com/ImNeow/Dev-Web-2022/wiki/Backlog#-quentin-laruelle-en-tant-quutilisateur--je-souhaite-pouvoir-voir-des-photos-du-magasin-afin-de-savoir-%C3%A0-quoi-ressemble-le-magasin) 
 
 
 ## Description
