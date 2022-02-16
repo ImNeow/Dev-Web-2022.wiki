@@ -1,4 +1,4 @@
-# Dev Web - Groupe [13] - Projet [Jaune 2]
+# Dev Web - Groupe [11] - Projet [Jaune 2]
 
 ## Membres du groupe
 
@@ -30,15 +30,17 @@ Nous allons faire le site web de la librairie Jaune 2 à Wavre, ainsi que la ges
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://url_to_fill)
 * [Gestionnaire de temps : Clockify ](https://app.clockify.me/shared/620d2443f527127949ce6650)
+* [Gestionnaire de tâches](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 
 
 
 # Organisation du groupe
-
-[Présentation de la manière dont votre groupe s'organise : réunions, communications, ...]
+### Réunion
+Notre groupe s'est organisé pour faire au minimum une réunion / semaine, le mercredi après-midi afin de constater l'évolution de chacun et de confronter d'éventuels problèmes.  
+### Communications
+Nous utilisons le Logiciel Microsoft Teams pour communiquer, dans un groupe crée pour l'occasion.
 
 
 # Outils utilisés
@@ -47,10 +49,13 @@ Nous allons faire le site web de la librairie Jaune 2 à Wavre, ainsi que la ges
 
 [Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ...]
 
+## Clockify 
+Nous utilisons l'outil Clockify pour gérer le temps de travail de chacun.
+
 ## Gestionnaire de tâches
 
 [Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]
 
-## Autres outils
+### Autres Outils
 
 [Quels autres outils ont été utilisés?  Pourquoi?]
