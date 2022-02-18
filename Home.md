@@ -31,7 +31,7 @@ Nous allons faire le site web de la librairie Jaune 2 à Wavre, ainsi que la ges
 ## Liens vers les outils
 
 * [Gestionnaire de temps : Clockify ](https://app.clockify.me/shared/620d2443f527127949ce6650)
-* [Gestionnaire de tâches : Github Project ](https://url_to_fill)
+* [Gestionnaire de tâches : Github Project ](https://github.com/ImNeow/Dev-Web-2022/projects/1)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 
 
