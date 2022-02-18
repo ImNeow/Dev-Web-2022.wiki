@@ -31,7 +31,7 @@ Nous allons faire le site web de la librairie Jaune 2 à Wavre, ainsi que la ges
 ## Liens vers les outils
 
 * [Gestionnaire de temps : Clockify ](https://app.clockify.me/shared/620d2443f527127949ce6650)
-* [Gestionnaire de tâches](https://url_to_fill)
+* [Gestionnaire de tâches : Github Project ](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 
 
@@ -52,9 +52,9 @@ Nous utilisons le logiciel Microsoft Teams pour communiquer, dans un groupe cré
 ## Clockify 
 Nous utilisons l'outil Clockify pour gérer le temps de travail de chacun.
 
-## Gestionnaire de tâches
+## Github Project
 
-[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]
+Nous utilisons l'outil Github Project pour gérer les différentes tâches de chacun
 
 ### Autres Outils
 
