@@ -21,7 +21,7 @@
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-|     10/02         |       Prise de Contact/Demandes                |         /           |
+|     10/02         |       Prise de Contact/Demandes                |         Explication des besoins client et de ses attentes, discussion sur la base de donnée du client et des échéances à respecter.            |
 |              |                       |                    |
 |              |                       |                    |
 
