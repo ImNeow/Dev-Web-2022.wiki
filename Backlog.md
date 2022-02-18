@@ -24,4 +24,5 @@ Saenen Cédric
 1. <h5> [Quentin Laruelle] En tant qu'utilisateur , je souhaite pouvoir voir des photos du magasin afin de savoir à quoi ressemble le magasin</h5>
 1. <h5> En tant qu'utilisateur , je souhaite pouvoir m'inscrire à une newsletter afin de rester au courant de l'actualité BD  </h5>
 1. <h5> En tant qu'administrateur , je souhaite pouvoir écrire un message qui sera envoyé à tous les abonnés de la newsletter afin de les informer des dernières nouveautés </h5>
+1. <h5> En tant que visiteur , je souhaite pouvoir avoir un moyen de contacter la boutique afin de pouvoir les contacter </h5>
 
