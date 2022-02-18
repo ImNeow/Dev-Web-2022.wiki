@@ -1,22 +1,27 @@
 # Description générale du projet
 
-1. Contexte
+1. Contexte  
+Il s'agit d'un projet scolaire pour le cours de Développement Informatique III à l'EPHEC
 
-2. Présentation du client et de son domaine d'activité
+2. Présentation du client et de son domaine d'activité  
+Le client est la librairie 'Jaune 2' à Wavre, tenue par Monsieur Saenen Cédric; il vend des BDs, comics et mangas
 
-3. Description du besoin
+3. Description du besoin  
+Le client a besoin d'une vitrine pour son magasin, ainsi qu'une plateforme d'inventaire pour ses collectors
 
-4. Objectif / valeur ajoutée du projet pour le client
+4. Objectif / valeur ajoutée du projet pour le client  
+Ce projet rajoutera de la visibilité au client, ainsi qu'un gain de temps par l'amélioration de l'organisation du site web qui sera totalement automatisé
 
-5. Contraintes
+5. Contraintes  
+La contrainte principale est de tenir compte du milieu professionnel et de la vision du client tout en tenant compte des consignes scolaires
 
 # Contacts avec le client
 
-1. Organisation des interactions
+1. Organisation des interactions  
+Réunions mensuelles tenues au magasin avec Monsieur Saenen
 
-2. Compte-rendu des contacts avec le client
+2. Compte-rendu des contacts avec le client  
 
-3. Compte-rendu des contacts avec le client
 
 
 | Date         | Eléments discutés     | Feedback du client |
