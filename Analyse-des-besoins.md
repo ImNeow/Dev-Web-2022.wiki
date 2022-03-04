@@ -42,7 +42,7 @@ Réunions mensuelles tenues au magasin avec Monsieur Saenen
 
 2. Design 
 
-[Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
+[Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] <br>
 ****Maquette #1****
 ![Maquette#1](https://user-images.githubusercontent.com/93135833/156764917-a0b94e45-4bba-4ba8-99ba-bde814851392.png)
 ****Maquette #2****
