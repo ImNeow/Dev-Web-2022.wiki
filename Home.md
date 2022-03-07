@@ -47,14 +47,14 @@ Nous utilisons le logiciel Microsoft Teams pour communiquer, dans un groupe cré
 
 ## Git 
 
-[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ...]
+Nous utilisons Git pour la facilité qu'il amène pour collaborer avec notre groupe car c'est pratique pour travailler en groupe sur un même projet
 
 ## Clockify 
 Nous utilisons l'outil Clockify pour gérer le temps de travail de chacun.
 
 ## Github Project
 
-Nous utilisons l'outil Github Project pour gérer les différentes tâches de chacun
+Nous utilisons l'outil Github Project pour gérer les différentes tâches de chacun.
 
 ### Autres Outils
 
