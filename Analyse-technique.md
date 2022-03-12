@@ -1,26 +1,26 @@
 # Architecture 
 
-[Schéma représentant l'architecture de l'application Web]
-
+[Schéma représentant l'architecture de l'application Web]  
+![image](https://user-images.githubusercontent.com/93135833/158037421-2e93ac3d-49bd-4589-a9ae-da72b8ad9e52.png)
+  
+  Nous pouvons voir  les fichiers utilisés pour le backend et ceux pour le frontend
 [Explication textuelle du schéma]
 
 # Backend
 
-**[Technologie choisie]**
+**Node JS**
 
 1. Justification du choix 
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
+Nous avons décidé de faire du MERN(¹). Ça nous permet de tout faire en Javascript que ça soit frontend ou backend. Si nous avions utilisé par exemple, du PHP, l'affaire aurait été corsée pour un effet semblable(²). 
 
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
+1 - https://www.mongodb.com/mern-stack  
+2 - https://doit.software/blog/nodejs-vs-php  
 
-2. Organisation du code
-
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+2. Organisation du code  
+![image](https://user-images.githubusercontent.com/93135833/158037893-a02894a8-2c95-44d2-a485-3ab2d60377e0.png)
+  
+Le fichier api.js fait la communication entre la MongoDB et le site web. Le Image.js est le modèle pour utiliser pour parler avec la base de données.
 
 3. Diagramme de classes UML
 
@@ -29,20 +29,19 @@ Exemples de ce qu'il ne faut pas faire :
 
 4. Fonctionnement
 
-[Explication du fonctionnement du backend.  Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
-
+Le frontend va faire une requête à l'API pour avoir, par exemple, des liens vers les images des livres et l'API va demander à la base de données qui va lui renvoyer les liens vers les images. L'API ensuite renvoie cela au site web qui va les afficher.
 # API
 
 [Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
 
-# Base de données : [Technologie choisie]
-
+# Base de données : Mongo DB
 1. Justification du choix 
-
+Pour continuer dans notre système de MERN, expliqué ci-dessus, nous avons décidé d'utiliser MongoDB.
 2. Diagrammes
-
+![image](https://user-images.githubusercontent.com/93135833/158038214-0fac5065-6259-49b7-b315-539fa0a8ccc6.png)
+  Dans notre db intitulée "Jaune2", nous avons une table "bd_images" dans lequel nous avons un champ "name" pour le nom de la bd et "link" pour le lien vers l'image.
 [Schémas EA / Relationnel de la DB]
 [Texte expliquant les diagrammes et justifiant les choix de conception]
 
