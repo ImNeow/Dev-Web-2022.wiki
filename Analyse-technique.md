@@ -12,7 +12,7 @@
 
 1. Justification du choix 
 
-Nous avons décidé de faire du MERN(¹). Ça nous permet de tout faire en Javascript que ça soit frontend ou backend. Si nous avions utilisé par exemple, du PHP, l'affaire aurait été corsée pour un effet semblable(²). 
+Nous avons décidé de faire du MERN¹. Ça nous permet de tout faire en Javascript que ça soit frontend ou backend. Si nous avions utilisé par exemple, du PHP, l'affaire aurait été corsée pour un effet semblable². 
 
 1 - https://www.mongodb.com/mern-stack  
 2 - https://doit.software/blog/nodejs-vs-php  
@@ -31,7 +31,7 @@ Le fichier api.js fait la communication entre la MongoDB et le site web. Le Imag
 
 Le frontend va faire une requête à l'API pour avoir, par exemple, des liens vers les images des livres et l'API va demander à la base de données qui va lui renvoyer les liens vers les images. L'API ensuite renvoie cela au site web qui va les afficher.
 # API
-
+Nous avons utilisé Express pour router les endpoints. Nous utilisons aussi Mongoose pour faire le lien vers la base de données.
 [Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
