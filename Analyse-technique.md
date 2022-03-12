@@ -1,6 +1,5 @@
 # Architecture 
-
-[Schéma représentant l'architecture de l'application Web]  
+ 
 ![image](https://user-images.githubusercontent.com/93135833/158037421-2e93ac3d-49bd-4589-a9ae-da72b8ad9e52.png)
   
   Nous pouvons voir  les fichiers utilisés pour le backend et ceux pour le frontend
