@@ -1,6 +1,6 @@
 # Architecture 
  
-![image](https://user-images.githubusercontent.com/93135833/158037421-2e93ac3d-49bd-4589-a9ae-da72b8ad9e52.png)
+![image](https://user-images.githubusercontent.com/71312500/158072823-770e44df-a659-4d29-a451-6e33561cb84a.png)
   
   Nous pouvons voir  les fichiers utilisés pour le backend et ceux pour le frontend
 [Explication textuelle du schéma]
