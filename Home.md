@@ -31,9 +31,13 @@ Nous allons faire le site web de la librairie Jaune 2 à Wavre, ainsi que la ges
 
 ## Liens vers les outils
 
-* [Gestionnaire de temps : Clockify ](https://app.clockify.me/shared/620d2443f527127949ce6650)
-* [Gestionnaire de tâches : Github Project ](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/projects/1)
-* [Vidéo de présentation du projet final](https://url_to_fill)
+* Gestionnaire de temps :  [ Clockify ](https://app.clockify.me/shared/620d2443f527127949ce6650)  
+[Kevin Keurvels](https://app.clockify.me/shared/622e349991b4c92b67285324)  
+[Tommy Riquet](https://app.clockify.me/shared/622e341791b4c92b67285322)  
+[Marina Quadu](https://app.clockify.me/shared/622e348391b4c92b67285323)  
+[Quentin Laruelle](https://app.clockify.me/shared/622e3466c35d774b54a24e2c)  
+  
+* Gestionnaire de tâches : [Github Project ](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/projects/1)
 
 
 
