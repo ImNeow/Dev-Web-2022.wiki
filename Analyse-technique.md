@@ -13,7 +13,8 @@ La structure du projet est divisé en 2 parties ;
 
 1. Justification du choix 
 
- 
+|| NodeJs | PHP | JAVA |
+
 
 1 - https://www.mongodb.com/mern-stack  
 2 - https://doit.software/blog/nodejs-vs-php  
