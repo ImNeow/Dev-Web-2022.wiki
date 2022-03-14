@@ -20,8 +20,8 @@
 
 ### Diagramme de classes UML
 
-[Diagramme de classes] 
-[Explication textuelle du diagramme de classes]
+![UML](https://user-images.githubusercontent.com/93135833/158214793-4bc7314c-c734-47cd-b551-aa946e7183b9.png)
+  Nos classes ne sont pas reliées entre elles car ce sont des classes n'ayant aucun lien entre elles.
 
 ### Fonctionnement
 
