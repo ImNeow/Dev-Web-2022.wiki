@@ -1,11 +1,6 @@
 # Architecture 
  
-![image](https://user-images.githubusercontent.com/71312500/158072823-770e44df-a659-4d29-a451-6e33561cb84a.png)
-  
-La structure du projet est divisé en 2 parties ;  
--Le Frontend  (en rouge)  
--Le Backend   (en bleu)  
-
+![Diagram](https://user-images.githubusercontent.com/71312500/158193564-9113422e-afbf-4397-ae99-8cf9c54563ba.png)
 
 # Backend
 
@@ -13,17 +8,21 @@ La structure du projet est divisé en 2 parties ;
 
 1. Justification du choix 
 
-|| NodeJs | PHP | JAVA |
-
+|  NodeJS |  PHP |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
 
 1 - https://www.mongodb.com/mern-stack  
 2 - https://doit.software/blog/nodejs-vs-php  
 
 2. Organisation du code  
-![image](https://user-images.githubusercontent.com/71312500/158073738-9fbfb572-1747-445d-92fa-3e4aa2bb2c7f.png)
+![image](https://user-images.githubusercontent.com/71312500/158072823-770e44df-a659-4d29-a451-6e33561cb84a.png)
   
-Le fichier "api.js" est utilisé pour faire la liaison entre la DB MongoDB et le Frontend.  
-Le dossier "models" est utilisé pour stocker les différents schémas employés lors de la communication avec la base de données.
+La structure du projet est divisé en 2 parties ;  
+-Le Frontend  (en rouge)  
+-Le Backend   (en bleu)  
 
 3. Diagramme de classes UML
 
