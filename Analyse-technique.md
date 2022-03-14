@@ -1,12 +1,12 @@
 # Architecture 
- 
+ ## Schéma d'architecture  
 ![Diagram](https://user-images.githubusercontent.com/71312500/158193564-9113422e-afbf-4397-ae99-8cf9c54563ba.png)
 
 # Backend
 
-**Node JS**
+## Node JS
 
-1. Justification du choix 
+### Justification du choix 
 
 | Critères |  NodeJS |  PHP | Python |
 |---|---|---|---|
@@ -14,32 +14,36 @@
 | base de données | Peut interagir avec tous les types de base de données  |  peut interagir avec tous les systèmes de base de données conventionnelles, légèrement plus limité que Node |      
 | synchronicité  | asynchrone  | synchrone, peut-être rendu asynchrone mais mise en place difficile et inutile dans le cadre de notre projet.  | | |
 
-2. Organisation du code  
+### Organisation du code  
 ![image](https://user-images.githubusercontent.com/71312500/158072823-770e44df-a659-4d29-a451-6e33561cb84a.png)
-  
-La structure du projet est divisé en 2 parties ;  
--Le Frontend  (en rouge)  
--Le Backend   (en bleu)  
 
-3. Diagramme de classes UML
+
+### Diagramme de classes UML
 
 [Diagramme de classes] 
 [Explication textuelle du diagramme de classes]
 
-4. Fonctionnement
+### Fonctionnement
 
 Le frontend va faire une requête à l'API pour avoir, par exemple, des liens vers les images des livres et l'API va demander à la base de données qui va lui renvoyer les liens vers les images. L'API ensuite renvoie cela au site web qui va les afficher.
 
 # API  
 [Lien vers la liste des endpoints documentés](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Documentation-de-l'API)
 
-1. **Principes de nommage**  
+## Principes de nommage  
+kebab-case : pour les URLs  
+CamelCase : pour les paramêtres en query String et les ressources
+
+### Exemple :
+Récupérer les BDs de la base de données:  
+![image](https://user-images.githubusercontent.com/71312500/158203342-a00221b3-d70a-4b4c-8fe2-21782866a0e9.png)
+
   
-2. **Technologie utilisée**  
-Express : Gestion des endpoints  
-Mongoose : Liaison avec la base de données MongoDB  
+## Technologie utilisée  
+Express : Framework standard basé sur NodeJS, utilisé pour la gestion des endpoints  
+Mongoose : Bibliothèque de programmation javascript orientée objet, utilisée dans la liaison avec la base de données MongoDB  
   
-3.  **Outils**  
+## Outils  
 Virtual Studio Code: Editeur de texte  
 PostMan API : Outils de test d'API  
  
@@ -49,10 +53,7 @@ PostMan API : Outils de test d'API
 **MERN** stack : (**M**)ongoDB (**E**)xpress (**R**)eact (**N**)odeJS  
 Nous justifions donc le choix de MongoDB par l'utilisation d'un MERN stack  
 
-2. Diagrammes
-![image](https://user-images.githubusercontent.com/93135833/158038214-0fac5065-6259-49b7-b315-539fa0a8ccc6.png)
-Dans notre base de données de test, intitulée "Jaune2", nous avons une table "bd_images" dans lequel nous stockons différentes Bandes dessinées un champ "name" pour le nom de la bd et "link" pour le lien vers l'image.  
-  
+## Diagrammes
 [Schémas EA / Relationnel de la DB]  
   
 [Texte expliquant les diagrammes et justifiant les choix de conception]  
