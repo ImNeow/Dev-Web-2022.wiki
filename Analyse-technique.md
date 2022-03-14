@@ -13,7 +13,7 @@ La structure du projet est divisé en 2 parties ;
 
 1. Justification du choix 
 
-Nous avons décidé de faire du MERN¹. Ça nous permet de tout faire en Javascript que ça soit frontend ou backend. Si nous avions utilisé par exemple, du PHP, l'affaire aurait été corsée pour un effet semblable². 
+ 
 
 1 - https://www.mongodb.com/mern-stack  
 2 - https://doit.software/blog/nodejs-vs-php  
