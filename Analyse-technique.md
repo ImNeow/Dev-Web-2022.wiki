@@ -8,14 +8,11 @@
 
 1. Justification du choix 
 
-|  NodeJS |  PHP | Python |   | 
-|---|---|---|---|---|
+| Critères |  NodeJS |  PHP | Python |
+|---|---|---|---|
 | Vitesse  |  Node plus rapide que PHP |  Plus lent que Node bien que rapide | Python rapide mais plus lourd à exécuter dans certains cas de figures mais plus lent dans l'ensemble que Node   |   
-| base de données | Peut interagir avec tous les types de base de données  |  peut interagir avec tous les systèmes de base de données conventionnelles, légèrement plus limité que Node |   |   
-| synchronicité  | asynchrone  |   | synchrone, peut-être rendu asynchrone mais mise en place difficile et inutile dans le cadre de notre projet.  |
-
-1 - https://www.mongodb.com/mern-stack  
-2 - https://doit.software/blog/nodejs-vs-php  
+| base de données | Peut interagir avec tous les types de base de données  |  peut interagir avec tous les systèmes de base de données conventionnelles, légèrement plus limité que Node |      
+| synchronicité  | asynchrone  | synchrone, peut-être rendu asynchrone mais mise en place difficile et inutile dans le cadre de notre projet.  | | |
 
 2. Organisation du code  
 ![image](https://user-images.githubusercontent.com/71312500/158072823-770e44df-a659-4d29-a451-6e33561cb84a.png)
