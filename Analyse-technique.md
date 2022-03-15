@@ -17,7 +17,7 @@
 **Conclusion**  
 Comme nous pouvons le voir ci-dessus, Node a bien des avantages qui nous intéresse dans notre projet. De plus, vu que la base de données utilisée en développement et celle qui sera utilisée en production ne seront pas les mêmes, le fait que Node n'a pas problème de compatibilité avec toutes les types de base de données nous intéresse et nous aidera par la suite.
 ### Organisation du code  
-![image](https://user-images.githubusercontent.com/71312500/158072823-770e44df-a659-4d29-a451-6e33561cb84a.png)
+![File Structure](https://user-images.githubusercontent.com/71312500/158370685-bd5338b8-0dd8-42d2-9a88-fb43188160f1.jpg)
 
 
 ### Diagramme de classes UML
