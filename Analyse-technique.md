@@ -38,8 +38,7 @@ CamelCase : pour les paramêtres en query String et les ressources
 
 ### Exemple :
 Récupérer les BDs de la base de données:  
-![image](https://user-images.githubusercontent.com/71312500/158203342-a00221b3-d70a-4b4c-8fe2-21782866a0e9.png)
-
+![image](https://user-images.githubusercontent.com/71312500/158370845-8353f9a3-3980-441d-80b9-1ead63f18cff.png)
   
 ## Technologie utilisée  
 Express : Framework standard basé sur NodeJS, utilisé pour la gestion des endpoints  
