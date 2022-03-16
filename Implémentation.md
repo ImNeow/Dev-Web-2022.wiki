@@ -47,4 +47,4 @@ PS: je suis trop beau.😏
 ## Bilan Kevin Keurvels
 
 [Lien vers la US](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/projects/1#card-77941742)    
-Pour ma US (qui était d'implémenter un carrousel d'images du magasins), j'ai été voir comment en créer un avant de me rendre compte que Bootstrap proposait un modèle de base. Je me suis inspiré en le changeant pour l'adapter au besoin du client et à l'allure du site. Ce qui m'a pris le plus de temps a été de le rendre responsive au niveau de la taille différente des images.
+Pour ma US (qui était d'implémenter un carrousel d'images du magasin), j'ai été voir comment en créer un, avant de me rendre compte que Bootstrap proposait un modèle de base. Je me suis inspiré en le changeant pour l'adapter au besoin du client et à l'allure du site. Ce qui m'a pris le plus de temps a été de le rendre responsive au niveau de la taille différente des images.
