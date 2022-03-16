@@ -11,11 +11,11 @@
 | Critères |  NodeJS |  PHP | Python |
 |---|---|---|---|
 | Vitesse  |  Node plus rapide que PHP |  Plus lent que Node bien que rapide | Python rapide mais lourd à exécuter  ||   
-| base de données | interaction avec tous types de base de données  |  interaction avec tous systèmes de base de données conventionnelles | Langage pas optimisé pour  ||  
+| base de données | interaction avec tous types de bases de données  |  interaction avec tous systèmes de bases de données conventionnelles | Langage pas optimisé pour  ||  
 | synchronicité  | asynchrone | asynchrone | Langage synchrone, peut-être asynchrone mais mise en place difficile  | | |
 
 **Conclusion**  
-Comme nous pouvons le voir ci-dessus, Node a bien des avantages qui nous intéresse dans notre projet. De plus, vu que la base de données utilisée en développement et celle qui sera utilisée en production ne seront pas les mêmes, le fait que Node n'a pas problème de compatibilité avec toutes les types de base de données nous intéresse et nous aidera par la suite.
+Comme nous pouvons le voir ci-dessus, Node a bien des avantages qui nous intéressent dans notre projet. De plus, vu que la base de données utilisée en développement et celle qui sera utilisée en production ne seront pas les mêmes, le fait que Node n'ait pas problème de compatibilité avec toutes les types de bases de données nous intéresse et nous aidera par la suite.
 ### Organisation du code  
 ![File Structure](https://user-images.githubusercontent.com/71312500/158370685-bd5338b8-0dd8-42d2-9a88-fb43188160f1.jpg)
 
