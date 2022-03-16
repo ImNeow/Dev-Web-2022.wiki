@@ -47,5 +47,4 @@ PS: je suis trop beau.
 ## Bilan Kevin Keurvels
 
 [Lien vers la description de l'US implémentée]
-Pour ma US (qui était d'implémenter un carrousel d'images du magasins), j'ai voir comment en créer un avant de me rendre compte que Bootstrap proposait un modèle de base.
-[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
+Pour ma US (qui était d'implémenter un carrousel d'images du magasins), j'ai voir comment en créer un avant de me rendre compte que Bootstrap proposait un modèle de base. Je me suis inspiré en le changeant pour l'adapter au besoin du client et à l'allure du site. Ce qui m'a pris le plus de temps a été de le rendre responsive au niveau de la taille différente des images.
