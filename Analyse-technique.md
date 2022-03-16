@@ -1,6 +1,9 @@
 # Architecture 
  ## Schéma d'architecture  
-![Diagram](https://user-images.githubusercontent.com/71312500/158193564-9113422e-afbf-4397-ae99-8cf9c54563ba.png)
+![Diagram](https://user-images.githubusercontent.com/71312500/158193564-9113422e-afbf-4397-ae99-8cf9c54563ba.png)  
+L'utilisateur interagit avec le PC  
+Le PC communique avec une API communiquer avec une DataBase sur Internet 
+
 ## Organisation du code  
 ![File Structure](https://user-images.githubusercontent.com/71312500/158370685-bd5338b8-0dd8-42d2-9a88-fb43188160f1.jpg)
 
