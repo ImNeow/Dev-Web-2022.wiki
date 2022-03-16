@@ -70,8 +70,13 @@ MongoDB a été conçue dans une optique de développement, avec l'objectif de s
 **React**
 
 1. Justification du choix du Framework JS  
-**React** : Framework javascript utilisé dans la conception d'un **MERN** : (**M**)ongoDB (**E**)xpress (**R**)eact (**N**)odeJS  
+**React** : Framework javascript utilisé dans la conception d'un **MERN** : (**M**)ongoDB (**E**)xpress (**R**)eact (**N**)odeJS.  
 
+| Critères |  React |  Angular | Vue.JS |
+|---|---|---|---|
+| Intégration| Redux  | rxJS | / ||   
+| Structure | /  |  Structure stricte imposée | Structure simplifiée  ||  
+| Langage | Javascript | Typescript | Javascript   | | |
 
 2. Justification du choix pour la mise en oeuvre du CSS  
 **React-Bootstrap** : Re-Implémentation complète de Bootstrap en utilisant des composants React sans aucune dépendance à Bootstrap ou jQuery.   
