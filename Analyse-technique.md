@@ -23,14 +23,14 @@ Node.js est un environnement bas niveau permettant l’exécution de JavaScript 
 | synchronicité  | asynchrone | asynchrone | Langage synchrone, peut-être asynchrone mais mise en place difficile  | | |
 
 **Conclusion**  
-Comme nous pouvons le voir ci-dessus, Node a bien des avantages qui nous intéressent dans notre projet. De plus, vu que la base de données utilisée en développement et celle qui sera utilisée en production ne seront pas les mêmes, le fait que Node n'ait pas problème de compatibilité avec toutes les types de bases de données nous intéresse et nous aidera par la suite.
+Comme nous pouvons le voir ci-dessus, Node a bien des avantages qui nous intéressent dans notre projet. De plus, vu que la base de données utilisée en développement et celle qui sera utilisée en production ne seront pas les mêmes, le fait que Node n'ait pas problème de compatibilité avec toutes les types de bases de données est un atout et nous aidera par la suite.
 
 Pour finir, nous avons décidé d'utiliser le modèle **MERN** stack : (**M**)ongoDB (**E**)xpress (**R**)eact (**N**)odeJS comme cela tout le frontend et le backend seront en Javascript pour une meilleure optimisation du code.
 
 ### Diagramme de classes UML
 
 ![UML](https://user-images.githubusercontent.com/93135833/158214793-4bc7314c-c734-47cd-b551-aa946e7183b9.png)  
-Nos classes ne sont pas reliées entre elles car ce sont des classes n'ayant aucun lien entre elles.
+Les systèmes NoSQL (à quelques exceptions près) ne proposent pas de schéma, ou en tout cas rien d’équivalent aux schémas relationnels, il n'y a donc pas de liens entre les classes.
 
 ### Fonctionnement
 
