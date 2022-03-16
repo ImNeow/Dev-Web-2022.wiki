@@ -4,7 +4,7 @@
 L'utilisateur interagit avec le PC  
 Le PC communique avec une API   
 L'API communique avec une Database sur Internet  
-La Database renvoie une réponse à l'API qui se charge de l'envoyer à l'ordinateur de l'utilisateur
+La Database renvoie une réponse à l'API qui se charge de la transférer à l'ordinateur de l'utilisateur.
 
 ## Organisation du code  
 ![File Structure](https://user-images.githubusercontent.com/71312500/158370685-bd5338b8-0dd8-42d2-9a88-fb43188160f1.jpg)
