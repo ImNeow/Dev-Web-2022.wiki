@@ -3,7 +3,7 @@
 Nous avons installé plusieurs add-ons sur notre VSCode (par exemple: ReactJS code snippets, Simple React snippets, ESLint, ...).
 # Bilan global de la réalisation
 
-## Historique des fonctionnalités
+## Historique des fonctionnalités 
 
 [Descriptions des fonctionnalités réalisées aux différentes étapes du projet (ex : MVP, sprint 1, ...), type "release notes"]
 
