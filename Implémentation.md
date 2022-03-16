@@ -27,13 +27,13 @@ L'administrateur peut gérer le stock et informer les clients du stock disponibl
 
 [Lien vers la US](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/projects/1#card-79152389)  
 
-J'ai bien aimé même si ça m'a pris du temps vu la difficulté rencontré. 🥰 Mais en vrai, je suis plutôt bon mais je veux pas montrer mon talent hihi. 
+J'ai bien aimé même si ça m'a pris du temps vu la difficulté rencontrée. 🥰 Mais en vrai, je suis plutôt bon mais je veux pas montrer mon talent hihi. 
 [Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]  
 
 ## Bilan Marina Quadu
 
 [Lien vers la US](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/projects/1#card-77941688)  
-Je suis très contente d'avoir réussi ma US après des heures à recherche intensives et productives hihi 💖.  
+Je suis très contente d'avoir réussi ma US après des heures de recherches intensives MAIS SURTOUT productives hihi 💖.  
 [Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
 
 ## Bilan Tommy Riquet
@@ -47,4 +47,4 @@ PS: je suis trop beau.😏
 ## Bilan Kevin Keurvels
 
 [Lien vers la US](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/projects/1#card-77941742)    
-Pour ma US (qui était d'implémenter un carrousel d'images du magasins), j'ai voir comment en créer un avant de me rendre compte que Bootstrap proposait un modèle de base. Je me suis inspiré en le changeant pour l'adapter au besoin du client et à l'allure du site. Ce qui m'a pris le plus de temps a été de le rendre responsive au niveau de la taille différente des images.
+Pour ma US (qui était d'implémenter un carrousel d'images du magasins), j'ai été voir comment en créer un avant de me rendre compte que Bootstrap proposait un modèle de base. Je me suis inspiré en le changeant pour l'adapter au besoin du client et à l'allure du site. Ce qui m'a pris le plus de temps a été de le rendre responsive au niveau de la taille différente des images.
