@@ -78,10 +78,11 @@ Nous avons choisi ce Framework car il inclut une compatibilité mobile très com
 ![Maquette#1](https://user-images.githubusercontent.com/93135833/156764917-a0b94e45-4bba-4ba8-99ba-bde814851392.png)
 
 ****Maquette #2****
-![Maquette#2](https://user-images.githubusercontent.com/93135833/156765034-08446364-a5cc-4daa-b93e-0bb2039e211f.png)
+![Maquette#2](https://user-images.githubusercontent.com/71312500/158597273-9c8245fe-8ccf-4544-97bb-63f1ed7181fc.jpg)
+
 
 ****Maquette #3****
-![image](https://user-images.githubusercontent.com/71312500/158590666-78ede4bc-0de7-4f45-b067-678bc2d1e6d1.png)
+![Maquette#3](https://user-images.githubusercontent.com/71312500/158590666-78ede4bc-0de7-4f45-b067-678bc2d1e6d1.png)
 
 4.  Fonctionnement  
 
