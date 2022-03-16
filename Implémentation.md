@@ -6,7 +6,7 @@ Nous avons installé plusieurs add-ons sur notre VSCode (par exemple: ReactJS co
 ## Historique des fonctionnalités 
 
 [Descriptions des fonctionnalités réalisées aux différentes étapes du projet (ex : MVP, sprint 1, ...), type "release notes"]
-
+Plusieurs fonctionnalités sont disponibles sur le site comme pouvoir se créer un compte, avoir un historique de ses achats ou voir sa remise.   L'administrateur peut gérer le stock et informer les clients 
 ## Historique de conception
 
 [Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]
@@ -17,12 +17,26 @@ Nous avons installé plusieurs add-ons sur notre VSCode (par exemple: ReactJS co
 
 # Bilan des implémentations individuelles d'US
 
-## Bilan [nom étud. 1]
+## Bilan Quentin Laruelle
 
 [Lien vers la description de l'US implémentée]
 
 [Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
 
-## Bilan [nom étud. 2]
+## Bilan Marina Quadu
 
-... 
+[Lien vers la description de l'US implémentée]
+
+[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
+
+## Bilan Tommy Riquet
+
+[Lien vers la description de l'US implémentée]
+
+[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
+
+## Bilan Kevin Keurvels
+
+[Lien vers la description de l'US implémentée]
+
+[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
