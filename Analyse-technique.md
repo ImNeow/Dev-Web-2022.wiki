@@ -25,6 +25,7 @@ Node.js est un environnement bas niveau permettant l’exécution de JavaScript 
 **Conclusion**  
 Comme nous pouvons le voir ci-dessus, Node a bien des avantages qui nous intéressent dans notre projet. De plus, vu que la base de données utilisée en développement et celle qui sera utilisée en production ne seront pas les mêmes, le fait que Node n'ait pas problème de compatibilité avec toutes les types de bases de données nous intéresse et nous aidera par la suite.
 
+Pour finir, nous avons décidé d'utiliser le modèle **MERN** stack : (**M**)ongoDB (**E**)xpress (**R**)eact (**N**)odeJS comme cela tout le frontend et le backend seront en Javascript pour une meilleure optimisation du code.
 
 ### Diagramme de classes UML
 
