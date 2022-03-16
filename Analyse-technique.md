@@ -11,7 +11,8 @@ La Database renvoie une réponse à l'API qui se charge de l'envoyer à l'ordina
 
 # Backend
 
-## Node JS
+## Node JS  
+Node.js est un environnement bas niveau permettant l’exécution de JavaScript côté serveur.
 
 ### Justification du choix 
 
@@ -60,9 +61,7 @@ PostMan API : Outils de test d'API
 Nous justifions donc le choix de MongoDB par l'utilisation d'un MERN stack  
 
 ## Diagrammes
-[Schémas EA / Relationnel de la DB]  
-  
-[Texte expliquant les diagrammes et justifiant les choix de conception]  
+MongoDB a été conçue dans une optique de développement, avec l'objectif de se libérer de la base de données et d'augmenter la productivité. Avec MongoDB, il suffit de stocker les données telles qu'elles sont utilisées dans l'application et de les interroger au moyen d'un langage de requête moderne. Votre schéma est flexible, ce qui permet aux développeurs d'intégrer continuellement de nouvelles fonctionnalités.
   
 
 # Frontend 
