@@ -1,6 +1,8 @@
 # Architecture 
  ## Schéma d'architecture  
 ![Diagram](https://user-images.githubusercontent.com/71312500/158193564-9113422e-afbf-4397-ae99-8cf9c54563ba.png)
+## Organisation du code  
+![File Structure](https://user-images.githubusercontent.com/71312500/158370685-bd5338b8-0dd8-42d2-9a88-fb43188160f1.jpg)
 
 # Backend
 
@@ -16,8 +18,6 @@
 
 **Conclusion**  
 Comme nous pouvons le voir ci-dessus, Node a bien des avantages qui nous intéressent dans notre projet. De plus, vu que la base de données utilisée en développement et celle qui sera utilisée en production ne seront pas les mêmes, le fait que Node n'ait pas problème de compatibilité avec toutes les types de bases de données nous intéresse et nous aidera par la suite.
-### Organisation du code  
-![File Structure](https://user-images.githubusercontent.com/71312500/158370685-bd5338b8-0dd8-42d2-9a88-fb43188160f1.jpg)
 
 
 ### Diagramme de classes UML
@@ -64,18 +64,29 @@ Nous justifions donc le choix de MongoDB par l'utilisation d'un MERN stack
 
 **[Technologie(s) choisie(s)]**
 
-1. Justification du choix du framework JS
+1. Justification du choix du framework JS  
+**React** : Framework javascript utilisé dans la conception d'un **MERN** : (**M**)ongoDB (**E**)xpress (**R**)eact (**N**)odeJS  
 
-2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
-3. Organisation du code
+2. Justification du choix pour la mise en oeuvre du CSS (Framework?)  
+**React-Bootstrap** : Re-Implémentation complète de Bootstrap en utilisant des composants React sans aucune dépendance à bootstrap ou jQuery.   
+Nous avons choisi ce Framework car il inclut une compatibilité mobile très complète et détaillée, tout en laissant libre cours aux développeurs de modifier à se guise les composants.
 
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+3. Apparence
 
-4. Apparence
+****Maquette #1****
+![Maquette#1](https://user-images.githubusercontent.com/93135833/156764917-a0b94e45-4bba-4ba8-99ba-bde814851392.png)
 
-[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
+****Maquette #2****
+![Maquette#2](https://user-images.githubusercontent.com/93135833/156765034-08446364-a5cc-4daa-b93e-0bb2039e211f.png)
 
-5.  Fonctionnement
+****Maquette #3****
+![image](https://user-images.githubusercontent.com/71312500/158590666-78ede4bc-0de7-4f45-b067-678bc2d1e6d1.png)
+
+4.  Fonctionnement  
+
+Routes dans le Frontend  
+Communication DB lorsque l'utilisateur sélectionne une page ou s'affiche les BDs,Mangas,Comics ou les Objets 
+Connection et Inscription sur le Site 
 
 [Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]
