@@ -67,15 +67,15 @@ MongoDB a été conçue dans une optique de développement, avec l'objectif de s
 
 # Frontend 
 
-**[Technologie(s) choisie(s)]**
+**React**
 
-1. Justification du choix du framework JS  
+1. Justification du choix du Framework JS  
 **React** : Framework javascript utilisé dans la conception d'un **MERN** : (**M**)ongoDB (**E**)xpress (**R**)eact (**N**)odeJS  
 
 
-2. Justification du choix pour la mise en oeuvre du CSS (Framework?)  
-**React-Bootstrap** : Re-Implémentation complète de Bootstrap en utilisant des composants React sans aucune dépendance à bootstrap ou jQuery.   
-Nous avons choisi ce Framework car il inclut une compatibilité mobile très complète et détaillée, tout en laissant libre cours aux développeurs de modifier à se guise les composants.
+2. Justification du choix pour la mise en oeuvre du CSS  
+**React-Bootstrap** : Re-Implémentation complète de Bootstrap en utilisant des composants React sans aucune dépendance à Bootstrap ou jQuery.   
+Nous avons choisi ce Framework car il inclut une compatibilité mobile très complète et détaillée, tout en laissant libre cours aux développeurs de modifier à sa guise les composants.
 
 3. Apparence
 
@@ -91,8 +91,6 @@ Nous avons choisi ce Framework car il inclut une compatibilité mobile très com
 
 4.  Fonctionnement  
 
-Routes dans le Frontend  
-Communication DB lorsque l'utilisateur sélectionne une page ou s'affiche les BDs,Mangas,Comics ou les Objets 
-Connection et Inscription sur le Site 
-
-[Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]
+Lorsque un utilisateur clique sur le bouton BD (du menu du bédéthèque), l'utilisateur est redirigé vers la route **/bedetheque** par le Frontend.  
+Une requête va alors être générée par le Backend qui va questionner la base de données MongoDB.  
+La réponse étant renvoyée vers le Frontend, ce dernier va la traiter et créer autant de cartes que de bd reçues.
