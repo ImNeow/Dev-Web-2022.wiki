@@ -44,8 +44,8 @@ CamelCase : pour les paramêtres en query String et les ressources
 
 ### Exemple :
 Récupérer les BDs de la base de données:  
-![image](https://user-images.githubusercontent.com/71312500/158370845-8353f9a3-3980-441d-80b9-1ead63f18cff.png)
-  
+![image](https://user-images.githubusercontent.com/71312500/158613940-8ef74596-7b72-492e-ba83-152df15f12ef.png)  
+ 
 ## Technologie utilisée  
 Express : Framework standard basé sur NodeJS, utilisé pour la gestion des endpoints  
 Mongoose : Bibliothèque de programmation javascript orientée objet, utilisée dans la liaison avec la base de données MongoDB  
