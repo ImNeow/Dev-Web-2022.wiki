@@ -93,4 +93,4 @@ Nous avons choisi ce Framework car il inclut une compatibilité mobile très com
 
 Lorsque un utilisateur clique sur le bouton BD (du menu du bédéthèque), l'utilisateur est redirigé vers la route **/bedetheque** par le Frontend.  
 Une requête va alors être générée par le Backend qui va questionner la base de données MongoDB.  
-La réponse étant renvoyée vers le Frontend, ce dernier va la traiter et créer autant de cartes que de bd reçues.
+La réponse étant renvoyée vers le Frontend, ce dernier va la traiter et créer autant de cartes que de bd reçues et va pour finir, les afficher à l'utilisateur.
