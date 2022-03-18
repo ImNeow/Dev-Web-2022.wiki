@@ -88,7 +88,7 @@ Nous avons choisi ce Framework car il inclut une compatibilité mobile très com
 ![Maquette#1](https://user-images.githubusercontent.com/93135833/156764917-a0b94e45-4bba-4ba8-99ba-bde814851392.png)
 
 ****Maquette #2****
-![Maquette#2](https://user-images.githubusercontent.com/71312500/158597273-9c8245fe-8ccf-4544-97bb-63f1ed7181fc.jpg)
+![Maquette#2](https://user-images.githubusercontent.com/71312500/158994380-5b14624d-eb72-4603-9ab1-ef837e532545.jpg)
 
 
 ****Maquette #3****
