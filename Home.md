@@ -27,7 +27,7 @@ Nous allons faire le site web de la librairie Jaune 2 à Wavre, ainsi que la ges
 
 -Affichage d'un preview de quelques pages de la BD  
 -Visite en VR de la boutique  
--Interaction avec le site web par des petites animations diverses (Easter Egg)
+-Interaction avec le site web par des petites animations diverses (Easter Eggs)
 
 ## Liens vers les outils
 
@@ -45,14 +45,14 @@ Nous allons faire le site web de la librairie Jaune 2 à Wavre, ainsi que la ges
 ### Réunion
 Notre groupe s'est organisé pour faire au minimum une réunion / semaine, le mercredi après-midi afin de constater l'évolution de chacun et de confronter d'éventuels problèmes. Une réunion le vendredi après-midi est aussi de temps en temps organisée.
 ### Communications
-Nous utilisons le logiciel Microsoft Teams pour communiquer, dans un groupe crée pour l'occasion.
+Nous utilisons le logiciel Microsoft Teams pour communiquer, dans un groupe créé pour l'occasion.
 
 
 # Outils utilisés
 
 ## Git 
 
-Nous utilisons Git pour la facilité qu'il amène pour collaborer avec notre groupe car c'est pratique pour travailler en groupe sur un même projet
+Nous utilisons Git pour la facilité qu'il amène pour collaborer car c'est pratique pour travailler en groupe sur un même projet
 
 ## Clockify 
 Nous utilisons l'outil Clockify pour gérer le temps de travail de chacun.
