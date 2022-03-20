@@ -59,10 +59,10 @@ PostMan API : Outils de test d'API
 # Base de données : Mongo DB
 1. Justification du choix  
 **MERN** stack : (**M**)ongoDB (**E**)xpress (**R**)eact (**N**)odeJS  
-Nous justifions donc le choix de MongoDB par l'utilisation d'un MERN stack  
+Nous justifions donc le choix de MongoDB par l'utilisation d'un MERN stack .
 
 ## Diagrammes
-MongoDB a été conçue dans une optique de développement, avec l'objectif de se libérer de la base de données et d'augmenter la productivité. Avec MongoDB, il suffit de stocker les données telles qu'elles sont utilisées dans l'application et de les interroger au moyen d'un langage de requête moderne. Votre schéma est flexible, ce qui permet aux développeurs d'intégrer continuellement de nouvelles fonctionnalités.
+MongoDB a été conçue dans une optique de développement, avec l'objectif de se libérer de la base de données et d'augmenter la productivité. Avec MongoDB, il suffit de stocker les données telles qu'elles sont utilisées dans l'application et de les interroger au moyen d'un langage de requête moderne. Le schéma est flexible, ce qui permet aux développeurs d'intégrer continuellement de nouvelles fonctionnalités.
   
 
 # Frontend 
@@ -70,7 +70,8 @@ MongoDB a été conçue dans une optique de développement, avec l'objectif de s
 **React**
 
 1. Justification du choix du Framework JS  
-**React** : Framework javascript utilisé dans la conception d'un **MERN** : (**M**)ongoDB (**E**)xpress (**R**)eact (**N**)odeJS.  
+**React** : Framework javascript utilisé dans la conception d'un **MERN** : (**M**)ongoDB (**E**)xpress (**R**)eact (**N**)odeJS. 
+React est une bibliothèque JavaScript open source dédiée à la création d'interfaces utilisateurs. Elle a tellement évolué qu'on la qualifie désormais de framework. React est réputé pour accélérer les vitesses de chargement des sites et ce , grâce à un DOM Virtuel, qui met à jour le rendu dans le navigateur seulement en cas de nécessité. Les performances s'en retrouvent accélérées et optimisées.
 
 | Critères |  React |  Angular | Vue.JS |
 |---|---|---|---|
