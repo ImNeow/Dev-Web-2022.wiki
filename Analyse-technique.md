@@ -1,6 +1,7 @@
 # Architecture 
  ## Schéma d'architecture  
-![Untitled Diagram](https://user-images.githubusercontent.com/71312500/159279020-f1583ae9-ef97-4d15-9450-446aecfce175.jpg)  
+![Untitled Diagram](https://user-images.githubusercontent.com/71312500/159281323-0e644d7b-bc89-46a6-b2e3-319b049c8cbb.jpg)
+
 L'utilisateur interagit avec le PC  
 Le PC communique le serveur web ou l'API sur Internet  
 Si Serveur Web :  
