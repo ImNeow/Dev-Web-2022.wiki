@@ -76,7 +76,7 @@ React est une bibliothèque JavaScript open source dédiée à la création d'in
 | Critères |  React |  Angular | Vue.JS |
 |---|---|---|---|
 | Intégration| Redux  | rxJS | / ||   
-| Structure | /  |  Structure stricte imposée | Structure simplifiée  ||  
+| Structure | Modulaire  |  Structure stricte imposée | Structure simplifiée  ||  
 | Langage | Javascript | Typescript | Javascript   | | |
 
 2. Justification du choix pour la mise en oeuvre du CSS  
