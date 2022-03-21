@@ -1,10 +1,14 @@
 # Architecture 
  ## Schéma d'architecture  
-![Diagram](https://user-images.githubusercontent.com/71312500/158193564-9113422e-afbf-4397-ae99-8cf9c54563ba.png)  
+![Untitled Diagram](https://user-images.githubusercontent.com/71312500/159279020-f1583ae9-ef97-4d15-9450-446aecfce175.jpg)  
 L'utilisateur interagit avec le PC  
-Le PC communique avec une API   
-L'API communique avec une Database sur Internet  
-La Database renvoie une réponse à l'API qui se charge de la transférer à l'ordinateur de l'utilisateur.
+Le PC communique le serveur web ou l'API sur Internet  
+Si Serveur Web :  
+Le serveur Web renvoie une réponse à l'ordinateur de l'utilisateur  
+Si API :  
+L'API communique avec la Database  
+La Database renvoie une réponse à l'API  
+L'API renvoie la réponse à l'ordinateur de l'utilisateur par Internet.
 
 ## Organisation du code  
 ![File Structure](https://user-images.githubusercontent.com/71312500/158370685-bd5338b8-0dd8-42d2-9a88-fb43188160f1.jpg)
