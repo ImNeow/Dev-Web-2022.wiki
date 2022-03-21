@@ -17,7 +17,7 @@ type : Type des livres reçus
 
 #### Description : La ressource est une BD de la boutique
 ```
- GET /getBook/<isbn>
+ GET /books/getBook/<isbn>
 ```  
 isbn : ISBN du Livre  
 => renvoie un livre correspondant à l'ISBN au format Json
