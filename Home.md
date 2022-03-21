@@ -23,7 +23,7 @@ Nous allons faire le site web de la librairie Jaune 2 à Wavre, ainsi que la ges
 
 [Jaune 2](https://www.jaune.be/)
 
-## Points fort du projet
+## Points forts du projet
 
 -Affichage d'un preview de quelques pages de la BD  
 -Visite en VR de la boutique  
