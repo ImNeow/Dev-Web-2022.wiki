@@ -1,6 +1,23 @@
 # Qualité du code
 
-Nous avons installé plusieurs add-ons sur notre VSCode (par exemple: ReactJS code snippets, Simple React snippets, ESLint, ...).
+### Extensions utilisées  
+- ReactJS code snippets  
+- Simple React snippets  
+- ESLint
+- ...
+
+### Convention de Codage  
+##### Noms de Variables :  
+Les variables et les fonctions sont écrites en camelCase et tous les noms commencent par une lettre.  
+##### Espace autour des opérateurs :  
+Nous avons mis des espaces autours de chaque opérateurs ( +, -, /, *).  
+##### Indentation du code :  
+Nous utilisons une tabulation ou 4 espaces pour indenter le code ainsi que deux retours à la ligne après la définition d'une fonction.  
+##### Règles de déclaration :  
+Après chaque instruction, nous ajoutons un point-virgule.  
+  
+
+
 # Bilan global de la réalisation
 
 ## Historique des fonctionnalités 
