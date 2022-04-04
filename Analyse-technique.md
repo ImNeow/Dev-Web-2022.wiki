@@ -35,7 +35,7 @@ Pour finir, nous avons décidé d'utiliser le modèle **MERN** stack : (**M**)on
 ### Diagramme de classes UML
 
 ![UML](https://user-images.githubusercontent.com/93135833/158214793-4bc7314c-c734-47cd-b551-aa946e7183b9.png)  
-Les systèmes NoSQL (à quelques exceptions près) ne proposent pas de schéma, ou en tout cas rien d’équivalent aux schémas relationnels, il n'y a donc pas de liens entre les classes.
+
 
 ### Fonctionnement
 
