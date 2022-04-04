@@ -34,7 +34,7 @@ Pour finir, nous avons décidé d'utiliser le modèle **MERN** stack : (**M**)on
 
 ### Diagramme de classes UML
 
-![UML](https://user-images.githubusercontent.com/93135833/158214793-4bc7314c-c734-47cd-b551-aa946e7183b9.png)  
+![UML](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/blob/V0.1/uml.png)  
 
 
 ### Fonctionnement
