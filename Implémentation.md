@@ -29,7 +29,7 @@ L'administrateur peut gérer le stock et informer les clients du stock disponibl
 
 ## Historique de conception
 
-❌ Une newsletter a été disponible pour les clients qui le souhaitait mais par la suite, le client a décidé d'abandonner cette fonctionnalité car elle lui prenait trop de temps. 
+❌ Un chat instantané d'aide envers un client a été pensé et un prototype avait commencé a être codé. Pour finir, cela a été abandonné car trop d'implication du côté administration. 
  
 [Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]
 
