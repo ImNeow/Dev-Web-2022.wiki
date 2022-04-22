@@ -35,7 +35,7 @@ L'administrateur peut gérer le stock et informer les clients du stock disponibl
 
 ## Bugs résiduels / dette technique
 
-✔️ Pour le moment, il n'y a rien à signaler. 
+✔️ Pour le moment, il n'y a rien à signaler.  
 [Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées.]
 
 # Bilan des implémentations individuelles d'US
