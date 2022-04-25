@@ -44,8 +44,7 @@ L'administrateur peut gérer le stock et informer les clients du stock disponibl
 
 [Lien vers la US](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/projects/1#card-79152389)  
 
-J'ai bien aimé même si ça m'a pris du temps vu la difficulté rencontrée. 🥰 Mais en vrai, je suis plutôt bon mais je veux pas montrer mon talent hihi. 
-[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]  
+Pour ma US, j'ai du afficher les cases contenant les BD dans la page bédéthèque. La première difficulté rencontrée a été de m'introduire et m'habituer au framework JS REACT. Le plus compliqué a été de passer les bons paramètres aux bons endroits. Finalement Internet et mon groupe furent mes amis pour m'aider à ne pas partir n'importe comment.
 
 ## Bilan Marina Quadu
 
