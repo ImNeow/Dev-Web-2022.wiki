@@ -55,11 +55,10 @@ Je suis très contente d'avoir réussi ma US après des heures de recherches int
 ## Bilan Tommy Riquet
 
 [Lien vers la US](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/projects/1#card-77942185)  
-Pour moi, c'était easy, j'ai même fait plein d'autres US en même temps.  
-
-PS: je suis trop beau.😏  
-[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
-
+Ce n'était pas la User Story la plus compliqué, la simple création de la page et du formulaire n'était en soit pas très long à implémenter.  
+Quelques balise Bootstrap à droite et à gauche pour rendre le tout responsive.  
+Le coté Backend par contre a posé quelques problèmes, mais c'est une autre "Story" 😉 
+  
 ## Bilan Kevin Keurvels
 
 [Lien vers la US](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/projects/1#card-77941742)    
