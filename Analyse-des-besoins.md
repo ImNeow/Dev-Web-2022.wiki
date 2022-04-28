@@ -28,7 +28,7 @@ Réunions mensuelles tenues au magasin avec Monsieur Saenen
 |--------------|-----------------------|--------------------|
 |     10/02         |       Prise de Contact/Demandes                |         Explication des besoins client et de ses attentes, discussion sur la base de donnée du client et des échéances à respecter.            |
 |       09/03       |            Présentation MVP + discussion design           |         Confirmation MVP + ajout de fonctionnalités           |
-|              |                       |                    |
+|        21/04      |           Présentation de l'avancement du site + discussion fonctionnalité            |         Ajout de fonctionnalités  |
 
 
 
