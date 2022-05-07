@@ -124,8 +124,9 @@ Aucune idée
 ## Kevin Keurvels
 
 [Bilan personnel de la réalisation des tests de l'US implémentée. ]
-[Lien vers le code de test produit par l'étudiant]
+[https://github.com/TommyRiquet/Dev3-GP11-Jaune2/blob/V0.1/Frontend/test/testUnitaire/registration.test.js]
 [Tableau de valeurs input/output utilisés pour chaque test]
+[Tableau de valeurs input/output utilisés pour chaque test (tests 1-30)](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l'application#tableaux-input-output)
 
 ## Marina Quadu
 
