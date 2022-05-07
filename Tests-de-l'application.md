@@ -8,17 +8,60 @@ Jest est très utilisé en Javascript car il permet la réalisation de plein de 
 ## Tests unitaires : Bilan
 
 ### Nombre de test  
-1
+30
 
 ### Méthodologie pour le choix des valeurs d'input  
-Aucune idée 
+Nous avons testé avec tout les types de paramètres possibles pour chaque fonction
 
 ### Tableaux input/ Output  
-#### Test N°1
+#### Test N°1-7 (Registration - checkNameValidity)
 |Input|Output|
 |---|---|
-| | |
-
+| "Kevin", "Keurvels" | true |
+| "Kevin4", "Keurvels" | false|
+| "Kevin", "Keurvels4" | false|
+| 5, "Keurvels" | false|
+| "Kevin4", 4 | false|
+| true, "Keurvels" | false|
+| "Kevin4", truc | false|
+#### Test N°8-12 (Registration - isNameCharactersEnough)
+|Input|Output|
+|---|---|
+| "Kevin", "Keurvels" | true |
+| "K", "Keurvels" | false|
+| "Kevin", "K" | false|
+| "", "Keurvels" | false|
+| "Kevin", "" | false|
+#### Test N°13-15 (Registration - isEmailCharactersEnough)
+|Input|Output|
+|---|---|
+| "k.keurvels@students.ephec.be" | true |
+| "k@st" | false|
+| "" | false|
+#### Test N°16-19 (Registration - checkEmailValidity)
+|Input|Output|
+|---|---|
+| "k.keurvels@students.ephec.be" | true |
+| "k.keurvels.students.ephec.be" | false|
+| "@students.ephec.be" | false|
+| "k.keurvels@" | false|
+#### Test N°20-27 (Registration - checkPasswordValidity)
+|Input|Output|
+|---|---|
+| "password", "password" | true |
+| "password", "passworr" | false|
+| 4, 4 | true|
+| 4, 7 | false|
+| false, false | true |
+| true, false | false|
+| "", "" | true|
+| "password", "" | false|
+#### Test N°28-30 (Registration - isNewsletterBoolean)
+|Input|Output|
+|---|---|
+| true | true |
+| "true" | false|
+| 4 | false|
 ### Code Coverage 
 
 ### Lien vers le code des tests
