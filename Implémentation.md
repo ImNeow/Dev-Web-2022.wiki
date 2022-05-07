@@ -49,7 +49,7 @@ Pour ma US, j'ai du afficher les cases contenant les BD dans la page bédéthèq
 ## Bilan Marina Quadu
 
 [Lien vers la US](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/projects/1#card-77941688)  
-Je suis très contente d'avoir réussi ma US après des heures de recherches intensives MAIS SURTOUT productives hihi 💖.  
+Je suis très contente d'avoir réussi ma US après des heures de recherches intensives et certainement pas rentables si on fait le bilan mais bon, pas le choix!  
 [Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
 
 ## Bilan Tommy Riquet
