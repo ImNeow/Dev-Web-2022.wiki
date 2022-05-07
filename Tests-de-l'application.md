@@ -117,15 +117,24 @@ Aucune idée
 
 ## Bilan général des tests
 
-[Analyse de la qualité de la validation du projet]
+Tout les tests ont été écrit mais n'ont pas pu être testés à cause d'une erreur inconnue lors du lancement de ses derniers. Le message d'erreur est **"Jest encountered an unexpected token"** et même un test d'une fonction ajoutant 1 à un paramètre nous retourne une erreur.
 
+### Bilan personnel de la réalisation des tests de l'US implémentée.
+### Marina Quadu
+[Bilan personnel de l'implémentation des tests]
+### Quentin Laruelle
+[Bilan personnel de l'implémentation des tests]
+### Tommy Riquet
+[Bilan personnel de l'implémentation des tests]
+#### Kevin Keurvels
+J'ai essayé de faire le plus de tests possibles (pour la US sur l'inscription) en testant les différentes fonctions qui testent que les données entrées respectent bien les règles. Le problème du lancement des tests est dommage mais tout les tests passent car je les ai testé directement depuis le formulaire et les messages, disant que je ne respecté pas les règles, sont bien apparus comme prévu.
+Bilan 
 # Tests individuels
 
 ## Kevin Keurvels
-
-[Bilan personnel de la réalisation des tests de l'US implémentée. ]  
+[Lien vers le bilan personnel de la réalisation des tests de l'US implémentée. ](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l%27application/_edit#kevin-keurvels)  
 [Lien vers le code de test produit par l'étudiant](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/blob/V0.1/Frontend/test/testUnitaire/registration.test.js)  
-[Tableau de valeurs input/output utilisés pour chaque test (tests 1-30)](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l'application#tableaux-input-output)
+[Lien vers le tableau de valeurs input/output utilisés pour chaque test (tests 1-30)](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l'application#tableaux-input-output)
 
 ## Marina Quadu
 
