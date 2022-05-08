@@ -62,24 +62,48 @@ Nous avons testé avec tout les types de paramètres possibles pour chaque fonct
 | 4 | false|  
 
 
-#### Test N°30-36 (CustomTable - Affichage du props)  
-props = {
-    "_id": "123",
-    "name": "Test",
-    "link": "https://www.test.com/",
-    "type": "test",
-    "description": "Test description",
-    "price": 10
-}
+#### Test N°31-32 (CustomTable - Affichage du nom)  
 
 |Input|Output|
 |---|---|
-| props._id | data-testid="id" |
-| props.name | data-testid="name" |
-| props.link | data-testid="link" |  
-| props.type | data-testid="type"|
-| props.description | data-testid="description"|
-| props.price | data-testid="prix" |
+| "Test" | "Test" |
+| "" | "Nom Incorrecte" |  
+
+#### Test N°33-37 (CustomTable - Affichage du lien)  
+
+|Input|Output|
+|---|---|
+|"https://www.test.com/imagetest1.jpg" | "https://www.test.com/imagetest1.jpg"|
+| "ttps://www.test.com/imagetest2.jpg"| "Lien Incorrecte" |
+| " "| "Lien Incorrecte" |
+|"www.test.com" | "Lien Incorrecte" |
+| "https://www.test.com/imagetest1.jg"| "Lien Incorrecte" |
+
+
+#### Test N°38-39 (CustomTable - Affichage du type)  
+
+|Input|Output|
+|---|---|
+| "statuette"| "statuette" |
+| "typeIncorrecte"| "Type Incorrecte" |
+
+#### Test N°40-41 (CustomTable - Affichage de la description)  
+
+|Input|Output|
+|---|---|
+| "Test description"| "Test description" |
+| " "| "Description Incorrecte" |
+
+
+#### Test N°42-44 (CustomTable - Affichage des prix)  
+
+|Input|Output|
+|---|---|
+| 10 | 10 |
+| -1 | "Prix Incorrecte" |
+| 0 | "Prix Incorrecte" |
+
+
 
 
 ### Code Coverage 
