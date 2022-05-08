@@ -6,7 +6,7 @@ Jest est très utilisé en Javascript car il permet la réalisation de plein de 
 ## Tests unitaires : Bilan
 
 ### Nombre de test  
-36
+44
 
 ### Méthodologie pour le choix des valeurs d'input  
 Nous avons testé avec tout les types de paramètres possibles pour chaque fonction
