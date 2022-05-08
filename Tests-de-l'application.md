@@ -1,7 +1,5 @@
 # Présentation globale des tests
 
-[Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
-
 Jest est un framework de test JavaScript maintenu par Meta, basé sur la simplicité et la prise en charge des grandes applications Web. Il est utilisé pour tester des projets utilisant Babel, Node.js, React ... Ce qui est notre cas.
 Jest est très utilisé en Javascript car il permet la réalisation de plein de type de test, unitaires, intégration, end-to-end etc.
 
