@@ -62,8 +62,8 @@ Nous avons testé avec tout les types de paramètres possibles pour chaque fonct
 | 4 | false|  
 
 
-#### Test N°30-36 (Edit - Affichage du props)  
-Objet = {
+#### Test N°30-36 (CustomTable - Affichage du props)  
+props = {
     "_id": "123",
     "name": "Test",
     "link": "https://www.test.com/",
