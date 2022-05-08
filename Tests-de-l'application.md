@@ -165,7 +165,7 @@ Nous avons testé avec tous les types de paramètres possibles pour chaque fonct
 |Input|Output|
 |---|---|
 |"123"|"/details/objets/123" |
-| "|{@[[^{#^{["|"/PageNotFound"|
+| "{@[[^{#^{["|"/PageNotFound"|
 | " "|"/PageNotFound"|
 | "-123"|"/PageNotFound"|
 
