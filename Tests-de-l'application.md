@@ -8,7 +8,7 @@ Jest est très utilisé en Javascript car il permet la réalisation de plein de 
 ## Tests unitaires : Bilan
 
 ### Nombre de test  
-30
+36
 
 ### Méthodologie pour le choix des valeurs d'input  
 Nous avons testé avec tout les types de paramètres possibles pour chaque fonction
@@ -61,58 +61,113 @@ Nous avons testé avec tout les types de paramètres possibles pour chaque fonct
 |---|---|
 | true | true |
 | "true" | false|
-| 4 | false|
+| 4 | false|  
+
+
+#### Test N°30-36 (Edit - Affichage du props)  
+Objet = {
+    "_id": "123",
+    "name": "Test",
+    "link": "https://www.test.com/",
+    "type": "test",
+    "description": "Test description",
+    "price": 10
+}
+
+|Input|Output|
+|---|---|
+| props._id | data-testid="id" |
+| props.name | data-testid="name" |
+| props.link | data-testid="link" |  
+| props.type | data-testid="type"|
+| props.description | data-testid="description"|
+| props.price | data-testid="prix" |
+
+
 ### Code Coverage 
 
 ### Lien vers le code des tests
-
-
-[A indiquer : 
-- le nombre de test, 
-- la méthodologie pour le choix des valeurs d'input, 
-- les tableaux input/output utilisés pour construire les tests 
-- si possible la couverture des tests concernés.  
-- Le lien vers le code des tests en question
-]
+Les Tests unitaires du Frontend se trouvent dans le dossier `/Frontend/test/testUnitaire` ([Voir Dossier](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/tree/V0.1/Frontend/test/testUnitaire))
 
 
 ## Tests d'intégration : Bilan 
 
 ### Nombre de test  
-1
+32
 
 ### Méthodologie pour le choix des valeurs d'input 
-Aucune idée 
+Nous avons testé avec tous les types de paramètres possibles pour chaque fonction mise à part ceux couvert par d'autres type de restrictions (Ex: DB qui oblige un int,...)
 
 ### Tableaux input/ Output  
-#### Test N°1
+#### Test N°1-3 (Bedetheque - Affichage du nom du livre)  
 |Input|Output|
 |---|---|
-| | |
+| "Tintin au Tibet" | "Tintin au Tibet" |
+| " " |"Nom Introuvable |
+| "Ce nom de carte est beaucoup trop grand pour être affiché correctement dans la page Objet du site web de la librairie Jaune2" | "Ce nom de carte est beaucoup trop grand pour être affiché correctement dans la page Objet du site..." |
+
+#### Test N°4-7 (Bedetheque - Affichage du lien du livre)  
+|Input|Output|
+|---|---|
+|"123"|"/details/book/123" |
+| "|{@[[^{#^{["|"/PageNotFound"|
+| " "|"/PageNotFound"|
+| "-123"|"/PageNotFound"|
+
+#### Test N°8-12 (Bedetheque - Affichage de l'image du livre )  
+|Input|Output|
+|---|---|
+|"https://www.test.com/imagetest1.jpg" | "https://www.test.com/imagetest1.jpg"|
+| "ttps://www.test.com/imagetest2.jpg"| "imageNotFound" |
+| " "| "imageNotFound" |
+|"www.test.com" | "imageNotFound" |
+| "https://www.test.com/imagetest1.jg"| "imageNotFound" |
+
+#### Test N°13-16 (Bedetheque - Affichage du prix du livre)  
+|Input|Output|
+|---|---|
+| 1 | 1€ |
+|0 | "Prix indisponible"|
+| -10.5|"Prix indisponible" |
+| -1 | "Prix indisponible"|
+
+
+#### Test N°17-19 (Objet - Affichage du nom de l'objet)  
+|Input|Output|
+|---|---|
+| "Tintin au Tibet" | "Tintin au Tibet" |
+| " " |"Nom Introuvable |
+| "Ce nom de carte est beaucoup trop grand pour être affiché correctement dans la page Objet du site web de la librairie Jaune2" | "Ce nom de carte est beaucoup trop grand pour être affiché correctement dans la page Objet du site..." |
+
+#### Test N°20-23 (Objet - Affichage du lien de l'objet )  
+|Input|Output|
+|---|---|
+|"123"|"/details/objets/123" |
+| "|{@[[^{#^{["|"/PageNotFound"|
+| " "|"/PageNotFound"|
+| "-123"|"/PageNotFound"|
+
+#### Test N°23-28 (Objet - Affichage de l'image de l'objet)  
+|Input|Output|
+|---|---|
+|"https://www.test.com/imagetest1.jpg" | "https://www.test.com/imagetest1.jpg"|
+| "ttps://www.test.com/imagetest2.jpg"| "imageNotFound" |
+| " "| "imageNotFound" |
+|"www.test.com" | "imageNotFound" |
+| "https://www.test.com/imagetest1.jg"| "imageNotFound" |
+
+#### Test N°28-32 (Objet - Affichage du prix de l'objet)  
+|Input|Output|
+|---|---|
+| 1 | 1€ |
+|0 | "Prix indisponible"|
+| -10.5|"Prix indisponible" |
+| -1 | "Prix indisponible"|
 
 ### Code Coverage 
 
 ### Lien vers le code des tests
-
-
-
-## Tests end-to-end : Bilan 
-
-### Nombre de test  
-1
-
-### Méthodologie pour le choix des valeurs d'input 
-Aucune idée 
-
-### Tableaux input/ Output  
-#### Test N°1
-|Input|Output|
-|---|---|
-| | |
-
-### Code Coverage 
-
-### Lien vers le code des tests
+Les Tests d'intégration du Frontend se trouvent dans le dossier `/Frontend/test/testIntegration` ([Voir Dossier](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/tree/V0.1/Frontend/test/testIntegration))
 
 
 ## Bilan général des tests
@@ -125,7 +180,9 @@ Tout les tests ont été écrit mais n'ont pas pu être testés à cause d'une e
 ### Quentin Laruelle
 [Bilan personnel de l'implémentation des tests]
 ### Tommy Riquet
-[Bilan personnel de l'implémentation des tests]
+J'ai écrit les tests d'intégration pour la Bedetheque et les tests unitaire pour le composant <CustomTable>, et même si intégration d'un mock m'était jusque la complètement inconnue, je pense bien m'en être sortie.  
+Le problème d'exécution des tests est fort dommage.
+
 #### Kevin Keurvels
 J'ai essayé de faire le plus de tests possibles (pour la US sur l'inscription) en testant les différentes fonctions qui testent que les données entrées respectent bien les règles. Le problème du lancement des tests est dommage mais tout les tests passent car je les ai testé directement depuis le formulaire et les messages, disant que je ne respecté pas les règles, sont bien apparus comme prévu.
 Bilan 
@@ -150,7 +207,7 @@ Bilan
 
 ## Tommy Riquet
 
-[Bilan personnel de la réalisation des tests de l'US implémentée. ]
-[Lien vers le code de test produit par l'étudiant]
-[Tableau de valeurs input/output utilisés pour chaque test]
+[Lien vers le bilan personnel de la réalisation des tests de l'US implémentée. ](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l%27application/_edit#tommy-riquet)  
+[Lien vers le code de test produit par l'étudiant](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/blob/V0.1/Frontend/test/testIntegration/bedetheque.test.js)  
+[Lien vers le tableau de valeurs input/output utilisés pour chaque test (tests 1-30)](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l%27application/_edit#tableaux-input-output-1)
 
