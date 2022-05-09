@@ -216,7 +216,7 @@ Bilan
 [Lien vers le tableau de valeurs input/output utilisées pour chaque test (tests 1-30)](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l'application#tableaux-input-output)
 
 ## Marina Quadu
-[Lien vers le bilan personnel de la réalisation des tests de l'US implémentée. ](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/projects/1#card-77941713) 
+[Lien vers le bilan personnel de la réalisation des tests de l'US implémentée. ](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/projects/1#card-77941713)<br> 
 [Lien vers le code de test produit par l'étudiant](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/blob/V0.1/Frontend/test/testIntegration/objet.test.js)
 [Lien vers le tableau de valeurs input/output utilisées pour chaque test d'intégration(tests 17-32)](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l%27application/_edit#tableaux-input-output-1)
 
