@@ -198,7 +198,7 @@ Tous les tests ont été écrits mais n'ont pas pu être testés à cause d'une 
 
 ### Bilan personnel de la réalisation des tests de l'US implémentée.
 ### Marina Quadu
-J'ai fait des tests d'intégration pour les objets en utilisant des mocks dont je ne comprenais pas le principe au début. L'exécution des tests ne fonctionne pas pour l'instant mais on va finir par trouver pourquoi.
+J'ai fait des tests d'intégration pour les objets en utilisant des mocks dont je ne comprenais pas le principe au début mais j'ai pu compter sur mes collègues de travail pour m'expliquer. L'exécution des tests ne fonctionne pas pour l'instant mais on va finir par trouver pourquoi.
 ### Quentin Laruelle
 [Bilan personnel de l'implémentation des tests]
 ### Tommy Riquet
@@ -206,20 +206,19 @@ J'ai écrit les tests d'intégration pour la Bedetheque et les tests unitaire po
 Le problème d'exécution des tests est fort dommage.
 
 #### Kevin Keurvels
-J'ai essayé de faire le plus de tests possibles (pour la US sur l'inscription) en testant les différentes fonctions qui testent que les données entrées respectent bien les règles. Le problème du lancement des tests est dommage mais tout les tests passent car je les ai testé directement depuis le formulaire et les messages, disant que je ne respecté pas les règles, sont bien apparus comme prévu.
+J'ai essayé de faire le plus de tests possibles (pour la US sur l'inscription) en testant les différentes fonctions qui testent que les données entrées respectent bien les règles. Le problème du lancement des tests est dommage mais tout les tests passent car je les ai testés directement depuis le formulaire et les messages, disant que je ne respectais pas les règles, sont bien apparus comme prévu.
 Bilan 
 # Tests individuels
 
 ## Kevin Keurvels
 [Lien vers le bilan personnel de la réalisation des tests de l'US implémentée. ](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l%27application/_edit#kevin-keurvels)  
 [Lien vers le code de test produit par l'étudiant](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/blob/V0.1/Frontend/test/testUnitaire/registration.test.js)  
-[Lien vers le tableau de valeurs input/output utilisés pour chaque test (tests 1-30)](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l'application#tableaux-input-output)
+[Lien vers le tableau de valeurs input/output utilisées pour chaque test (tests 1-30)](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l'application#tableaux-input-output)
 
 ## Marina Quadu
-[Lien vers le bilan personnel de la réalisation des tests de l'US implémentée. ](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/projects/1#card-77941713)
-
+[Lien vers le bilan personnel de la réalisation des tests de l'US implémentée. ](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/projects/1#card-77941713) 
 [Lien vers le code de test produit par l'étudiant](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/blob/V0.1/Frontend/test/testIntegration/objet.test.js)
-[Tableau de valeurs input/output utilisés pour chaque test d'intégration(tests 17-32)](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l%27application/_edit#tableaux-input-output-1)
+[Lien vers le tableau de valeurs input/output utilisées pour chaque test d'intégration(tests 17-32)](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l%27application/_edit#tableaux-input-output-1)
 
 ## Quentin Laruelle
 
@@ -231,7 +230,7 @@ Bilan
 
 [Lien vers le bilan personnel de la réalisation des tests de l'US implémentée. ](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l%27application/_edit#tommy-riquet)  
 [Lien vers le code de test produit par l'étudiant](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/blob/V0.1/Frontend/test/testIntegration/bedetheque.test.js)  
-[Lien vers le tableau de valeurs input/output utilisés pour chaque test unitaire(tests 30-44)](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l%27application/_edit#tableaux-input-output-1)  
-[Lien vers le tableau de valeurs input/output utilisés pour chaque test d'intégration(tests 1-16)](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l%27application/_edit#tableaux-input-output-1)
+[Lien vers le tableau de valeurs input/output utilisées pour chaque test unitaire(tests 30-44)](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l%27application/_edit#tableaux-input-output-1)  
+[Lien vers le tableau de valeurs input/output utilisées pour chaque test d'intégration(tests 1-16)](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l%27application/_edit#tableaux-input-output-1)
 
 
