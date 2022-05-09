@@ -115,7 +115,7 @@ Les Tests unitaires du Frontend se trouvent dans le dossier `/Frontend/test/test
 ## Tests d'intégration : Bilan 
 
 ### Nombre de test  
-32
+44
 
 ### Méthodologie pour le choix des valeurs d'input 
 Nous avons testé avec tous les types de paramètres possibles pour chaque fonction mise à part ceux couvert par d'autres type de restrictions (Ex: DB qui oblige un int,...)
@@ -169,7 +169,7 @@ Nous avons testé avec tous les types de paramètres possibles pour chaque fonct
 | " "|"/PageNotFound"|
 | "-123"|"/PageNotFound"|
 
-#### Test N°23-28 (Objet - Affichage de l'image de l'objet)  
+#### Test N°24-28 (Objet - Affichage de l'image de l'objet)  
 |Input|Output|
 |---|---|
 |"https://www.test.com/imagetest1.jpg" | "https://www.test.com/imagetest1.jpg"|
@@ -178,13 +178,39 @@ Nous avons testé avec tous les types de paramètres possibles pour chaque fonct
 |"www.test.com" | "imageNotFound" |
 | "https://www.test.com/imagetest1.jg"| "imageNotFound" |
 
-#### Test N°28-32 (Objet - Affichage du prix de l'objet)  
+#### Test N°29-32 (Objet - Affichage du prix de l'objet)  
 |Input|Output|
 |---|---|
 | 1 | 1€ |
 |0 | "Prix indisponible"|
 | -10.5|"Prix indisponible" |
 | -1 | "Prix indisponible"|
+
+#### Test N°33-35 (Curiosite - affichage du nom de la curiosité)  
+|Input|Output|
+|---|---|
+| Largo Winch | Largo Winch |
+|"" | "Nom introuvable"|
+| "Ce nom de carte est beaucoup trop grand pour être affiché correctement dans la page Curiosite du site web de la librairie Jaune2",
+|"Ce nom de carte est beaucoup trop grand pour être affiché correctement dans la page Curiosite du ..." |
+
+#### Test N°36-39 (Curiosite - Vérification du lien vers la page détail )  
+|Input|Output|
+|---|---|
+|"111" | "/details/curiosite/111"|
+| "@#@@|[[^^"| "/PageNotFound" |
+| " "| "/PageNotFound" |
+|"-145" | "/PageNotFound" |
+
+#### Test N°40-44 (Curiosite - Affichage de l'image de curiosité)  
+|Input|Output|
+|---|---|
+|"https://www.test.com/imagetest1.jpg" | "https://www.test.com/imagetest1.jpg"|
+| "ttps://www.test.com/imagetest2.jpg"| "imageNotFound" |
+| " "| "imageNotFound" |
+|"www.test.com" | "imageNotFound" |
+| "https://www.test.com/imagetest1.jg"| "imageNotFound" |
+
 
 ### Code Coverage 
 
@@ -200,7 +226,7 @@ Tous les tests ont été écrits mais n'ont pas pu être testés à cause d'une 
 ### Marina Quadu
 J'ai fait des tests d'intégration pour les objets en utilisant des mocks dont je ne comprenais pas le principe au début mais j'ai pu compter sur mes collègues de travail pour m'expliquer. L'exécution des tests ne fonctionne pas pour l'instant mais on va finir par trouver pourquoi.
 ### Quentin Laruelle
-[Bilan personnel de l'implémentation des tests]
+J'ai écrit des tests d'intégration en me basant sur les explications de mes camarades. Ne voyant pas par où commencer les tests sur ce projet, la plus grande partie du temps accordée à leur réalisation a été d'imaginer sur quelle partie effectuer les tests. Heureusement que mes camarades ont pu m'aiguiller et m'expliquer le processus.
 ### Tommy Riquet
 J'ai écrit les tests d'intégration pour la Bedetheque et les tests unitaire pour le composant <CustomTable>, et même si intégration d'un mock m'était jusque la complètement inconnue, je pense bien m'en être sorti.  
 Le problème d'exécution des tests est fort dommage.
@@ -222,9 +248,9 @@ Bilan
 
 ## Quentin Laruelle
 
-[Bilan personnel de la réalisation des tests de l'US implémentée. ]
-[Lien vers le code de test produit par l'étudiant]
-[Tableau de valeurs input/output utilisés pour chaque test]
+[Lien vers le bilan personnel de la réalisation des tests de l'US implémentée. ](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l%27application/_edit#quentin-laruelle)  
+[Lien vers le code de test produit par l'étudiant](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/blob/V0.1/Frontend/test/testIntegration/curiosite.test.js)  
+[Lien vers le tableau de valeurs input/output utilisées pour chaque test d'intégration(tests 33-44)](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l%27application/_edit#test-n33-35-curiosite---affichage-du-nom-de-la-curiosit%C3%A9)  
 
 ## Tommy Riquet
 
