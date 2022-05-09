@@ -227,7 +227,7 @@ J'ai fait des tests d'intégration pour les objets en utilisant des mocks dont j
 ### Quentin Laruelle
 J'ai écrit des tests d'intégration en me basant sur les explications de mes camarades. Ne voyant pas par où commencer les tests sur ce projet, la plus grande partie du temps accordée à leur réalisation a été d'imaginer sur quelle partie effectuer les tests. Heureusement que mes camarades ont pu m'aiguiller et m'expliquer le processus.
 ### Tommy Riquet
-J'ai écrit les tests d'intégration pour la Bedetheque et les tests unitaire pour le composant <CustomTable>, et même si intégration d'un mock m'était jusque la complètement inconnue, je pense bien m'en être sorti.  
+J'ai écrit les tests d'intégration pour la Bedetheque et les tests unitaire pour le composant "CustomTable", et même si intégration d'un mock m'était jusque la complètement inconnue, je pense bien m'en être sorti.  
 Le problème d'exécution des tests est fort dommage.
 
 #### Kevin Keurvels
