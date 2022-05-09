@@ -67,7 +67,7 @@ Nous avons testé avec tout les types de paramètres possibles pour chaque fonct
 |Input|Output|
 |---|---|
 | "Test" | "Test" |
-| "" | "Nom Incorrecte" |  
+| "" | "Nom Incorrect" |  
 
 #### Test N°33-37 (CustomTable - Affichage du lien)  
 
@@ -157,7 +157,7 @@ Nous avons testé avec tous les types de paramètres possibles pour chaque fonct
 #### Test N°17-19 (Objet - Affichage du nom de l'objet)  
 |Input|Output|
 |---|---|
-| "Tintin au Tibet" | "Tintin au Tibet" |
+| "Obélix et son menhir" | "Obélix et son menhir" |
 | " " |"Nom Introuvable |
 | "Ce nom de carte est beaucoup trop grand pour être affiché correctement dans la page Objet du site web de la librairie Jaune2" | "Ce nom de carte est beaucoup trop grand pour être affiché correctement dans la page Objet du site..." |
 
@@ -198,11 +198,11 @@ Tout les tests ont été écrit mais n'ont pas pu être testés à cause d'une e
 
 ### Bilan personnel de la réalisation des tests de l'US implémentée.
 ### Marina Quadu
-[Bilan personnel de l'implémentation des tests]
+J'ai fait des tests d'intégration pour les objets en utilisant des mocks dont je ne comprenais pas le principe au début. L'exécution des tests ne fonctionne pas pour l'instant mais on va finir par trouver pourquoi.
 ### Quentin Laruelle
 [Bilan personnel de l'implémentation des tests]
 ### Tommy Riquet
-J'ai écrit les tests d'intégration pour la Bedetheque et les tests unitaire pour le composant <CustomTable>, et même si intégration d'un mock m'était jusque la complètement inconnue, je pense bien m'en être sortie.  
+J'ai écrit les tests d'intégration pour la Bedetheque et les tests unitaire pour le composant <CustomTable>, et même si intégration d'un mock m'était jusque la complètement inconnue, je pense bien m'en être sorti.  
 Le problème d'exécution des tests est fort dommage.
 
 #### Kevin Keurvels
@@ -217,7 +217,7 @@ Bilan
 
 ## Marina Quadu
 
-[Bilan personnel de la réalisation des tests de l'US implémentée. ]
+[Lien vers le bilan personnel de la réalisation des tests de l'US implémentée. ]
 [Lien vers le code de test produit par l'étudiant]
 [Tableau de valeurs input/output utilisés pour chaque test]
 
