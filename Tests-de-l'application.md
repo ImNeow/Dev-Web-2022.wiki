@@ -237,7 +237,7 @@ Bilan
 # Tests individuels
 
 ## Kevin Keurvels
-[Lien vers le bilan personnel de la réalisation des tests de l'US implémentée. ](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l%27application/_edit#kevin-keurvels)  
+[Lien vers le bilan personnel de la réalisation des tests de l'US implémentée. ](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Impl%C3%A9mentation#bilan-kevin-keurvels)  
 [Lien vers le code de test produit par l'étudiant](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/blob/V0.1/Frontend/test/testUnitaire/registration.test.js)  
 [Lien vers le tableau de valeurs input/output utilisées pour chaque test (tests 1-30)](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l'application#tableaux-input-output)
 
@@ -254,7 +254,7 @@ Bilan
 
 ## Tommy Riquet
 
-[Lien vers le bilan personnel de la réalisation des tests de l'US implémentée. ](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l%27application/_edit#tommy-riquet)  
+[Lien vers le bilan personnel de la réalisation des tests de l'US implémentée. ](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Impl%C3%A9mentation#bilan-tommy-riquet)  
 [Lien vers le code de test produit par l'étudiant](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/blob/V0.1/Frontend/test/testIntegration/bedetheque.test.js)  
 [Lien vers le tableau de valeurs input/output utilisées pour chaque test unitaire(tests 30-44)](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l%27application/_edit#tableaux-input-output-1)  
 [Lien vers le tableau de valeurs input/output utilisées pour chaque test d'intégration(tests 1-16)](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l%27application/_edit#tableaux-input-output-1)
