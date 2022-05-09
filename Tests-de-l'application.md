@@ -194,7 +194,7 @@ Les Tests d'intégration du Frontend se trouvent dans le dossier `/Frontend/test
 
 ## Bilan général des tests
 
-Tout les tests ont été écrit mais n'ont pas pu être testés à cause d'une erreur inconnue lors du lancement de ses derniers. Le message d'erreur est **"Jest encountered an unexpected token"** et même un test d'une fonction ajoutant 1 à un paramètre nous retourne une erreur.
+Tout les tests ont été écrits mais n'ont pas pu être testés à cause d'une erreur inconnue lors du lancement de ses derniers. Le message d'erreur est **"Jest encountered an unexpected token"** et même un test d'une fonction ajoutant 1 à un paramètre nous retourne une erreur.
 
 ### Bilan personnel de la réalisation des tests de l'US implémentée.
 ### Marina Quadu
@@ -232,6 +232,6 @@ Bilan
 [Lien vers le bilan personnel de la réalisation des tests de l'US implémentée. ](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l%27application/_edit#tommy-riquet)  
 [Lien vers le code de test produit par l'étudiant](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/blob/V0.1/Frontend/test/testIntegration/bedetheque.test.js)  
 [Lien vers le tableau de valeurs input/output utilisés pour chaque test unitaire(tests 30-44)](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l%27application/_edit#tableaux-input-output-1)  
-[Lien vers le tableau de valeurs input/output utilisés pour chaque test d'intégration(tests 1-32)](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l%27application/_edit#tableaux-input-output-1)
+[Lien vers le tableau de valeurs input/output utilisés pour chaque test d'intégration(tests 1-16)](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Tests-de-l%27application/_edit#tableaux-input-output-1)
 
 
