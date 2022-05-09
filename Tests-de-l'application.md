@@ -21,7 +21,7 @@ Nous avons testé avec tout les types de paramètres possibles pour chaque fonct
 | 5, "Keurvels" | false|
 | "Kevin4", 4 | false|
 | true, "Keurvels" | false|
-| "Kevin4", truc | false|
+| "Kevin4", true | false|
 #### Test N°8-12 (Registration - isNameCharactersEnough)
 |Input|Output|
 |---|---|
