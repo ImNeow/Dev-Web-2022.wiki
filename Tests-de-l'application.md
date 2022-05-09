@@ -217,7 +217,7 @@ Bilan
 
 ## Marina Quadu
 
-[Lien vers le bilan personnel de la réalisation des tests de l'US implémentée. ]
+[Lien vers le bilan personnel de la réalisation des tests de l'US implémentée. ](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/projects/1#card-77941713)
 [Lien vers le code de test produit par l'étudiant]
 [Tableau de valeurs input/output utilisés pour chaque test]
 
