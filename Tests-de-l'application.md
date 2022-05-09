@@ -6,13 +6,13 @@ Jest est très utilisé en Javascript car il permet la réalisation de plein de 
 ## Tests unitaires : Bilan
 
 ### Nombre de test  
-44
+48
 
 ### Méthodologie pour le choix des valeurs d'input  
 Nous avons testé avec tout les types de paramètres possibles pour chaque fonction
 
 ### Tableaux input/ Output  
-#### Test N°1-7 (Registration - checkNameValidity)
+#### Test N°1-11 (Registration - checkNameValidity)
 |Input|Output|
 |---|---|
 | "Kevin", "Keurvels" | true |
@@ -22,7 +22,11 @@ Nous avons testé avec tout les types de paramètres possibles pour chaque fonct
 | "Kevin4", 4 | false|
 | true, "Keurvels" | false|
 | "Kevin4", true | false|
-#### Test N°8-12 (Registration - isNameCharactersEnough)
+| undefined, "Keurvels" | false|
+| "Kevin4", undefined | false|
+| undefined, "Keurvels" | false|
+| "Kevin", undefined| false|
+#### Test N°12-16 (Registration - isNameCharactersEnough)
 |Input|Output|
 |---|---|
 | "Kevin", "Keurvels" | true |
@@ -30,20 +34,20 @@ Nous avons testé avec tout les types de paramètres possibles pour chaque fonct
 | "Kevin", "K" | false|
 | "", "Keurvels" | false|
 | "Kevin", "" | false|
-#### Test N°13-15 (Registration - isEmailCharactersEnough)
+#### Test N°17-19 (Registration - isEmailCharactersEnough)
 |Input|Output|
 |---|---|
 | "k.keurvels@students.ephec.be" | true |
 | "k@st" | false|
 | "" | false|
-#### Test N°16-19 (Registration - checkEmailValidity)
+#### Test N°20-23 (Registration - checkEmailValidity)
 |Input|Output|
 |---|---|
 | "k.keurvels@students.ephec.be" | true |
 | "k.keurvels.students.ephec.be" | false|
 | "@students.ephec.be" | false|
 | "k.keurvels@" | false|
-#### Test N°20-27 (Registration - checkPasswordValidity)
+#### Test N°24-31 (Registration - checkPasswordValidity)
 |Input|Output|
 |---|---|
 | "password", "password" | true |
@@ -54,7 +58,7 @@ Nous avons testé avec tout les types de paramètres possibles pour chaque fonct
 | true, false | false|
 | "", "" | true|
 | "password", "" | false|
-#### Test N°28-30 (Registration - isNewsletterBoolean)
+#### Test N°32-34 (Registration - isNewsletterBoolean)
 |Input|Output|
 |---|---|
 | true | true |
@@ -62,14 +66,14 @@ Nous avons testé avec tout les types de paramètres possibles pour chaque fonct
 | 4 | false|  
 
 
-#### Test N°31-32 (CustomTable - Affichage du nom)  
+#### Test N°35-36 (CustomTable - Affichage du nom)  
 
 |Input|Output|
 |---|---|
 | "Test" | "Test" |
 | "" | "Nom Incorrect" |  
 
-#### Test N°33-37 (CustomTable - Affichage du lien)  
+#### Test N°37-41 (CustomTable - Affichage du lien)  
 
 |Input|Output|
 |---|---|
@@ -80,14 +84,14 @@ Nous avons testé avec tout les types de paramètres possibles pour chaque fonct
 | "https://www.test.com/imagetest1.jg"| "Lien Incorrect" |
 
 
-#### Test N°38-39 (CustomTable - Affichage du type)  
+#### Test N°42-43 (CustomTable - Affichage du type)  
 
 |Input|Output|
 |---|---|
 | "statuette"| "statuette" |
 | "typeIncorrecte"| "Type Incorrect" |
 
-#### Test N°40-41 (CustomTable - Affichage de la description)  
+#### Test N°44-45 (CustomTable - Affichage de la description)  
 
 |Input|Output|
 |---|---|
@@ -95,7 +99,7 @@ Nous avons testé avec tout les types de paramètres possibles pour chaque fonct
 | " "| "Description Incorrecte" |
 
 
-#### Test N°42-44 (CustomTable - Affichage des prix)  
+#### Test N°46-48 (CustomTable - Affichage des prix)  
 
 |Input|Output|
 |---|---|
@@ -232,7 +236,7 @@ Le problème d'exécution des tests est fort dommage.
 
 #### Kevin Keurvels
 J'ai essayé de faire le plus de tests possibles (pour la US sur l'inscription) en testant les différentes fonctions qui testent que les données entrées respectent bien les règles. Le problème du lancement des tests est dommage mais tout les tests passent car je les ai testés directement depuis le formulaire et les messages, disant que je ne respectais pas les règles, sont bien apparus comme prévu.
-Bilan 
+
 # Tests individuels
 
 ## Kevin Keurvels
