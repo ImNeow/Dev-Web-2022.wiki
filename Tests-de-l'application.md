@@ -74,10 +74,10 @@ Nous avons testé avec tout les types de paramètres possibles pour chaque fonct
 |Input|Output|
 |---|---|
 |"https://www.test.com/imagetest1.jpg" | "https://www.test.com/imagetest1.jpg"|
-| "ttps://www.test.com/imagetest2.jpg"| "Lien Incorrecte" |
-| " "| "Lien Incorrecte" |
-|"www.test.com" | "Lien Incorrecte" |
-| "https://www.test.com/imagetest1.jg"| "Lien Incorrecte" |
+| "ttps://www.test.com/imagetest2.jpg"| "Lien Incorrect" |
+| " "| "Lien Incorrect" |
+|"www.test.com" | "Lien Incorrect" |
+| "https://www.test.com/imagetest1.jg"| "Lien Incorrect" |
 
 
 #### Test N°38-39 (CustomTable - Affichage du type)  
@@ -85,7 +85,7 @@ Nous avons testé avec tout les types de paramètres possibles pour chaque fonct
 |Input|Output|
 |---|---|
 | "statuette"| "statuette" |
-| "typeIncorrecte"| "Type Incorrecte" |
+| "typeIncorrecte"| "Type Incorrect" |
 
 #### Test N°40-41 (CustomTable - Affichage de la description)  
 
@@ -100,8 +100,8 @@ Nous avons testé avec tout les types de paramètres possibles pour chaque fonct
 |Input|Output|
 |---|---|
 | 10 | 10 |
-| -1 | "Prix Incorrecte" |
-| 0 | "Prix Incorrecte" |
+| -1 | "Prix Incorrect" |
+| 0 | "Prix Incorrect" |
 
 
 
