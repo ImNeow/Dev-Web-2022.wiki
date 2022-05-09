@@ -191,8 +191,7 @@ Nous avons testé avec tous les types de paramètres possibles pour chaque fonct
 |---|---|
 | Largo Winch | Largo Winch |
 |"" | "Nom introuvable"|
-| "Ce nom de carte est beaucoup trop grand pour être affiché correctement dans la page Curiosite du site web de la librairie Jaune2",
-|"Ce nom de carte est beaucoup trop grand pour être affiché correctement dans la page Curiosite du ..." |
+| "Ce nom de carte est beaucoup trop grand pour être affiché correctement dans la page Curiosite du site web de la librairie Jaune2", | "Ce nom de carte est beaucoup trop grand pour être affiché correctement dans la page Curiosite du ..." |
 
 #### Test N°36-39 (Curiosite - Vérification du lien vers la page détail )  
 |Input|Output|
