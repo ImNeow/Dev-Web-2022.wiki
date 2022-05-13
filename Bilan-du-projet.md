@@ -34,14 +34,14 @@ Son utilisation est très ergonomique de part son système de _DragandDrop_ inte
 
 | Type de tâche | Quentin Laruelle | Kevin Keurvels| Marina Quadu|Tommy Riquet| 
 |:---------------:|:------------------:|:---------------:|:-------------:|:------------:|
-| Rédaction US  |        1 h 50    |        1 h 00   |             |    6 h 34  |
-| Testing       |        3 h 20      |        5 h 35 |             |    12 h 57 |
-| Debugging     |        3 h 20      |       5 h 52  |             |   16 h 26  |
-| Wiki          |        2 h 40      |       5 h 22  |             |   9 h 27   |
+| Rédaction US  |        1 h 50    |        1 h 00   |      4 h 15       |    6 h 34  |
+| Testing       |        3 h 20      |        5 h 35 |       11 h 20      |    12 h 57 |
+| Debugging     |        3 h 20      |       5 h 52  |      12 h 20       |   16 h 26  |
+| Wiki          |        2 h 40      |       5 h 22  |      4 h 45       |   9 h 27   |
 | Réunion Client|         6 h 00     |        6 h 00   |       6 h 00  |     6 h 00   |
-| Apprentissage |          4 h 39  |       14 h 18 |             |    15 h 34 |
+| Apprentissage |          4 h 39  |       14 h 18 |      28 h 45       |    15 h 34 |
 | Coaching      |        20 h 00     |       20 h 00   |      20 h 00  |    20 h 00   |
-| Implem US     |         32 h 11  |      41 h 27  |             |   51 h 31  |
+| Implem US     |         32 h 11  |      41 h 27  |       59 h 02      |   51 h 31  |
 | **Total**     |   ** 74 h**      |**98 h 10**    |   **0 h**   |  **142 h** |
   
   
