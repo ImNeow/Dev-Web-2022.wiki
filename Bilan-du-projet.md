@@ -2,34 +2,47 @@
 
 [Etes-vous arrivés au bout du projet?  Chacune des phases a-t'elle été correctement menée à bien?  Le client est-il content?  Et vous?]
 
+
 ## Points fort du projet
 
 [Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]
+
+- La plupart du projet a été réalisé avec les membres du groupe lors de sessions de groupe.
+- Les animations du site web ,souhaitées par le client, ont été réalisées dans les temps.
+- 
+- 
 
 
 
 # Collaboration
 
 [Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]
+
 ## Bilan de l'organisation du groupe
+Organisation très structurée avec deux réunions par semaine à des jours prédéfinis, ainsi qu'une augmentation de celles-ci pendant les vacances de Pâques (à raison d'une tous les deux jours).
 
 ## Bilan de l'utilisation de Git
+Au commencement de ce projet, beaucoup de recherche ont été faite sur l'utilisation de Git ainsi que de Github. Par la suite, les cours de gestion de projet nous ont éclairci sur ces outils et leur utilisation quotidienne.  
 
 ## Bilan de l'utilisation du gestionnaire de tâches
+Nous avons utilisé Github Project pour gérer nos différentes tâches. Cet outil nous permet d'avoir une bonne vue d'ensemble de l'avancée du projet, ainsi que des éléments restants à effectuer.  
+Son utilisation est très ergonomique de part son système de _DragandDrop_ interactif.   
 
 # Temps consacré au projet 
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
-| Type de tâche | Etudiant 1 | Etudiant 2 | ...| 
-|---------------|------------|------------|----|
-| Apprentissage |      25h   | 35 h       |    |
-| Rédaction US  |      15h   | 10 h       |    |
-| Implem US     |      50h   | 20 h       |    |
-| Tâche techn.  |      3h    | 30 h       |    |
-| Wiki          |      10h   | 5h         |    |
-| ...           |      ...   | ...        |    |
-| **Total**     |   **125h** |**130h**    |    |
+| Type de tâche | Quentin Laruelle | Kevin Keurvels| Marina Quadu|Tommy Riquet| 
+|---------------|------------------|---------------|-------------|------------|
+| Coaching      |        20H       |       20H     |      20H    |    20H     |
+| Réunion Client|         6H       |        6H     |       6H    |     6H     |
+| Apprentissage |                  |               |             |            |
+| Rédaction US  |                  |               |             |            |
+| Implem US     |                  |               |             |            |
+| Testing       |                  |               |             |            |
+| Debugging     |                  |               |             |            |
+| Wiki          |                  |               |             |            |
+| **Total**     |   **0H**         |**0H**         |   **0H**    |   **0H**   |
 
 [+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]
 
