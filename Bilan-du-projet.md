@@ -45,7 +45,7 @@ Son utilisation est très ergonomique de part son système de _DragandDrop_ inte
 | **Total**     |   ** 74 h**      |**98 h 10**    |   **153 h 30**   |  **142 h** |
   
   
-Heure Total du Groupe : **467 h 40**
+Heure Total du Groupe : **467 h 40**  
 [+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]
 
 
