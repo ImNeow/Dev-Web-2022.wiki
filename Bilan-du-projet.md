@@ -34,15 +34,15 @@ Son utilisation est très ergonomique de part son système de _DragandDrop_ inte
 
 | Type de tâche | Quentin Laruelle | Kevin Keurvels| Marina Quadu|Tommy Riquet| 
 |---------------|------------------|---------------|-------------|------------|
-| Coaching      |        20H       |       20H     |      20H    |    20H     |
-| Réunion Client|         6H       |        6H     |       6H    |     6H     |
-| Apprentissage |                  |               |             |            |
-| Rédaction US  |                  |               |             |            |
-| Implem US     |                  |               |             |            |
-| Testing       |                  |               |             |            |
-| Debugging     |                  |               |             |            |
-| Wiki          |                  |               |             |            |
-| **Total**     |   **0H**         |**0H**         |   **0H**    |   **0H**   |
+| Coaching      |        20 h       |       20 h     |      20 h    |    20 h     |
+| Réunion Client|         6 h       |        6 h     |       6 h    |     6 h     |
+| Apprentissage |                  |               |             |      15 h 34 |
+| Rédaction US  |                  |               |             |       6 h 34     |
+| Implem US     |                  |               |             |      81 h 31      |
+| Testing       |                  |               |             |      12 h 57 |
+| Debugging     |                  |               |             |16 h 26            |
+| Wiki          |                  |               |             |     12 h 57       |
+| **Total**     |   **0 h**         |**0 h**         |   **0 h**    |   **142 h 20**   |
 
 [+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]
 
