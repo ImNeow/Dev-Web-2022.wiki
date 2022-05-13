@@ -3,14 +3,17 @@
 [Etes-vous arrivés au bout du projet?  Chacune des phases a-t'elle été correctement menée à bien?  Le client est-il content?  Et vous?]
 
 
+
+
+
+
 ## Points fort du projet
 
 [Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]
 
 - La plupart du projet a été réalisé avec les membres du groupe lors de sessions de groupe.
 - Les animations du site web ,souhaitées par le client, ont été réalisées dans les temps.
-- 
-- 
+
 
 
 
@@ -30,8 +33,6 @@ Son utilisation est très ergonomique de part son système de _DragandDrop_ inte
 
 # Temps consacré au projet 
 
-[Tableau à adapter à votre projet sur base de vos timesheets]
-
 | Type de tâche | Quentin Laruelle | Kevin Keurvels| Marina Quadu|Tommy Riquet| 
 |:---------------:|:------------------:|:---------------:|:-------------:|:------------:|
 | Rédaction US  |        1 h 50    |        1 h 00   |      4 h 15       |    6 h 34  |
@@ -46,8 +47,11 @@ Son utilisation est très ergonomique de part son système de _DragandDrop_ inte
   
   
 Heures Total du Groupe : **467 h 40**  
-[+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]
+  
+### Analyse réflexive  
 
+Comme vous pouvez le constater ci-dessus, le temps alloué, qui était de 10h/personne/semaine, a été pour la plupart respecté et même dépassé...  Cela nous a donc permis de réaliser presque l'entièreté du Projet excepté pour la Sécurisation et le Déploiement.  
+Nous avons décidé de travailler les points principaux ensemble et de laisser la liberté aux autres de continuer les User Stories.   
 
 # Bilans individuels
 
