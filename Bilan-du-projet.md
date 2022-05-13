@@ -42,7 +42,7 @@ Son utilisation est très ergonomique de part son système de _DragandDrop_ inte
 | Apprentissage |          4 h 39  |       14 h 18 |      35 h 45       |    15 h 34 |
 | Coaching      |        20 h 00     |       20 h 00   |      20 h 00  |    20 h 00   |
 | Implem US     |         32 h 11  |      41 h 27  |       59 h 02      |   51 h 31  |
-| **Total**     |   ** 74 h**      |**98 h 10**    |   **153 h 30**   |  **142 h** |
+| **Total**     |   **74 h**      |**98 h 10**    |   **153 h 30**   |  **142 h** |
   
   
 Heures Total du Groupe : **467 h 40**  
