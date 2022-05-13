@@ -38,11 +38,11 @@ Son utilisation est très ergonomique de part son système de _DragandDrop_ inte
 | Réunion Client|         6 h       |        6 h     |       6 h    |     6 h     |
 | Apprentissage |                  |       14 h 18        |             |      15 h 34 |
 | Rédaction US  |                |        1 h       |             |       6 h 34     |
-| Implem US     |                  |        71 h 27       |             |      81 h 31      |
+| Implem US     |                  |        71 h 27       |             |      51 h 31      |
 | Testing       |                  |        5 h 35       |             |      12 h 57 |
 | Debugging     |                  |       5 h 52        |             |16 h 26            |
 | Wiki          |                  |       5 h 22        |             |     9 h 27       |
-| **Total**     |   **0 h**         |**98 h 10**         |   **0 h**    |   **142 h 20**   |
+| **Total**     |   **0 h**         |**98 h 10**         |   **0 h**    |   **142 h**   |
 
 [+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]
 
