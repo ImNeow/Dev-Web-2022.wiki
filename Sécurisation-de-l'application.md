@@ -2,7 +2,11 @@
 
 ## Biens à protéger
 
-En premier lieu, il faut sécuriser le code
+Les éléments importants à sécuriser sont : 
+- Le code
+- la base de données
+- le serveur
+- l'API
 
 [Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
 - Le code, 
