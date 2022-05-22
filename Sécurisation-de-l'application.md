@@ -2,12 +2,26 @@
 
 ## Biens à protéger
 
+En premier lieu, il faut sécuriser le code
+
 [Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
 - Le code, 
 - la DB
 - et le serveur. ]
 
 ## Risques
+
+Attaque par déni de service (DDoS)
+
+Injection SQL
+
+Virus
+
+Ransomware
+
+Hameçonnage
+
+Defacing
 
 [Pour chaque élément, indiquez : 
   - quelles menaces risquent de l'impacter, 
@@ -17,6 +31,15 @@
 Classez ces menaces en fonction du risque.]
 
 ## Contre-mesures
+
+Mettre à jour le serveur régulièrement
+Les nouvelles mises à jour contiennent souvent des correctifs pour les vulnérabilités identifiées dans les versions précédentes ainsi que des nouvelles fonctionnalités et améliorations de sécurité.
+
+#### Utiliser l'authentification par clé publique pour SSH
+Une clé ssh comporte plus de bits qu'un mot de passe et est donc plus sécurisée.
+
+#### Changer le port SSH
+En définissant un port différent (22 par défaut), on minimise le risque d'accès non désiré.
 
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
 
