@@ -17,7 +17,7 @@ OVH garantie l'intégralité de ses serveurs avec une garantie matérielle par S
 # Technique de déploiement
 
 L'idée de déploiement continue sur notre Github nous a traversé l'esprit, mais en terme de timing, l'implémentation d'un script yml n'a pas pu se faire.  
-Nous avons donc déployer manuellement le site web sur le VPS en suivant les étapes ci-dessous:  
+Nous avons donc déployé manuellement le site web sur le VPS en suivant les étapes ci-dessous:  
 ##### Déploiement du Frontend  
 - Se connecter au VPS 
 - Cloner le repo sur le VPS avec `git clone https://github.com/TommyRiquet/Dev3-GP11-Jaune2.git`  
