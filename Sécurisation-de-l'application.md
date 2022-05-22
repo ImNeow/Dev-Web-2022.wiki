@@ -8,51 +8,59 @@ Les éléments importants à sécuriser sont :
 - le serveur
 - l'API
 
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
-- Le code, 
-- la DB ---> Docker
-- et le serveur ---> Fail2ban, les clés SSH, HTTPS
-- l'API ---> 
-
 ## Risques
 
-Attaque par déni de service (DDoS)
+- Defacing
+C'est une attaque informatique qui consiste à exploiter une faille d'un site web pour en changer le contenu, souvent la page d'accueil.
 
-Virus
+- DDoS (Distributed Denial of Service)
+Le but d'une attaque de type DDos est de rendre indisponible un service en submergeant toute la bande passante afin d'empêcher les utilisateurs de l'utiliser.
 
-Injection SQL
+- Spear phisphing
+Il s’agit d’envoyer des emails fortement personnalisés pour inciter un utilisateur à partager des informations personnelles, comme des identifiants à l'aide d'un lien URL vers un formulaire Web.
 
-Hameçonnage
+- Virus
+Bon nombre de ces programmes malveillants peuvent créer des portes dérobées dans le système ce qui permet à leurs auteurs d'avoir accès des informations importantes.
 
-Defacing
-
-[Pour chaque élément, indiquez : 
-  - quelles menaces risquent de l'impacter, 
-  - avec quelle probabilité 
-  - et quel impact de l'attaque qui résulterait de cette menace.  
-
-Classez ces menaces en fonction du risque.]
+- Injection SQL
+Elle permet d'exploiter les failles de sécurité des applications qui ont une interaction avec une base de données. Le but est d'injecter dans la requête SQL en cours un morceau de requête non prévu par le système et pouvant en compromettre la sécurité.
 
 ## Contre-mesures
 
-#### Mettre à jour le serveur régulièrement
-Les nouvelles mises à jour contiennent souvent des correctifs pour les vulnérabilités identifiées dans les versions précédentes ainsi que des nouvelles fonctionnalités et améliorations de sécurité.
+### Ce qui a été fait
 
-#### Utiliser l'authentification par clé publique pour SSH
-Une clé ssh comporte plus de bits qu'un mot de passe et est donc plus sécurisée.
+#### Sécuriser le serveur contre les attaques par force brute
+Un logiciel comme fail2ban analyse les logs à la recherche de tentatives répétées de connexions afin de bannir l'adresse ip de la source responsable de ces tentatives.
+
+### Installation d'un reverse Proxy
+Le reverse Proxy, placé entre le serveur et Internet, protège le serveur d'une attaque provenant d'utilisateurs malveillants qui pourraient insérer un code pour accéder à la base de données.
+
+#### Pare-feu
+Le pare-feu annalyse spécifiquement le trafic Web et bloque toute tentative d'exploitation de vulnérabilités. Il fonctionne à la fois comme un antivirus et comme un antimalware. Nous avons installé UFW car il est extrêmement simple et rapide à installer.
+
+#### AntiVirus :
+Pour contrer les virus et autres logiciels malveillants, il faut envisager l'installation d'un antivirus complet de nouvelle génération.
 
 #### Changer le port SSH
 En définissant un port différent (22 par défaut), on minimise le risque d'accès non désiré.
 
-[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
+#### Limiter et sécuriser les accès
+Les mots de passe sont suffisamment sécurisés et le nombre de personnes ayant un accès admin est restreint.
+
+### Ce qu'il reste à faire
+
+#### Sécurisation du site en mettant en place https
+Bien que la mise en place d'https ne soit pas très compliquée, il nous faut néanmoins un nom de domaine afin d'obtenir les certificats requis.
+
+#### Mettre à jour le serveur régulièrement
+Les nouvelles mises à jour contiennent souvent des correctifs pour les vulnérabilités identifiées dans les versions précédentes ainsi que des nouvelles fonctionnalités et améliorations de sécurité. Il était prévu d'automatiser la mise à jour régulière du serveur mais par manque de temps, cela n'a pu être réalisé.
+
+#### Tests d'intrusion
+Simulation d'une attaque dans le but de détecter les vulnérabilités. Encore une fois par manque de temps, ceci n'a pu être réalisé bien qu'il existe des outils gratuits et open source tels que Owasp Zap ou Arachni qui aurait pu faire l'affaire.
 
 ## Suivi de la sécurisation
 
-[Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
-
-# Validation de la sécurité
-
-[Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
+[Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]] 
 
 # Cadre légal
 
@@ -68,7 +76,7 @@ La RGPD stipule qu’il est nécessaire d’avoir un consentement dit explicite 
 
 Pour l’instant, les cookies ne sont pas nécessaires sur notre site. Aucun des champs remplissable n’est préremplit, par exemple la case pour suivre la newsletter n’est pas pré cochée. L’utilisateur a les pleins droits sur les données qu’il souhaite donner sur notre site. Si l’utilisateur souhaite s’inscrire et complète le formulaire, il accepte d’envoyer et de stocker son nom, prénom et adresse mail sur la base de données de notre site. 
 
-### Le droit à l’effacement (version allégée du [droit à l'oubli](https://fr.wikipedia.org/wiki/Droit_%C3%A0_l%27oubli)) (article 17) 
+### Le droit à l’effacement (version allégée) (article 17) 
 
 - Contrainte : 
 
@@ -100,5 +108,14 @@ Pour l’instant les données sont lisibles en clair sur le site si la route pr�
 
 
 # Bilan
+Il est clair que la sécurisation qui a été mise en place est assez légère et insuffisante. 
+Une fois de plus, d'un point de vue temps, il nous a été impossible de creuser les différentes solutions expliquées ci-dessus. Il nous manque également quelques notions juridiques pour pouvoir être exhaustifs.
+De plus, nous étions censés pouvoir avoir accès au serveur déjà en place chez le client mais, dû à de nombreuses complications, nous avons dû nous rabattre sur un plan B en dernière minute. 
 
-[D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
+## Sources
+
+https://fr.wikipedia.org/wiki/Attaque_par_d%C3%A9ni_de_service
+https://fr.wikipedia.org/wiki/Injection_SQL
+https://www.lesassisesdelacybersecurite.com/Le-blog/Glossaire/Defiguration-Defacing#:~:text=La%20d%C3%A9figuration%20de%20sites%20web,sa%20page%20d'accueil).
+https://github.com/CardinPatson/SysAdmin/wiki
+https://www.journaldunet.com/solutions/dsi/1493351-cinq-bonnes-pratiques-pour-securiser-son-site-web/
