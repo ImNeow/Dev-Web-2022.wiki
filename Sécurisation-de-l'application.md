@@ -119,3 +119,4 @@ https://fr.wikipedia.org/wiki/Injection_SQL
 https://www.lesassisesdelacybersecurite.com/Le-blog/Glossaire/Defiguration-Defacing#:~:text=La%20d%C3%A9figuration%20de%20sites%20web,sa%20page%20d'accueil).
 https://github.com/CardinPatson/SysAdmin/wiki
 https://www.journaldunet.com/solutions/dsi/1493351-cinq-bonnes-pratiques-pour-securiser-son-site-web/
+https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-ufw-on-ubuntu-20-04-fr
