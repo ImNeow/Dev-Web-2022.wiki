@@ -9,6 +9,7 @@ En premier lieu, il faut sécuriser le code
 - la DB ---> Docker
 - et le serveur ---> Fail2ban, les clés SSH, HTTPS
 - l'API ---> 
+
 ## Risques
 
 Attaque par déni de service (DDoS)
