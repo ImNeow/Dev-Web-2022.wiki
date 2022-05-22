@@ -6,18 +6,16 @@ En premier lieu, il faut sécuriser le code
 
 [Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
 - Le code, 
-- la DB
-- et le serveur. ]
-
+- la DB ---> Docker
+- et le serveur ---> Fail2ban, les clés SSH, HTTPS
+- l'API ---> 
 ## Risques
 
 Attaque par déni de service (DDoS)
 
-Injection SQL
-
 Virus
 
-Ransomware
+Injection SQL
 
 Hameçonnage
 
@@ -32,7 +30,7 @@ Classez ces menaces en fonction du risque.]
 
 ## Contre-mesures
 
-Mettre à jour le serveur régulièrement
+#### Mettre à jour le serveur régulièrement
 Les nouvelles mises à jour contiennent souvent des correctifs pour les vulnérabilités identifiées dans les versions précédentes ainsi que des nouvelles fonctionnalités et améliorations de sécurité.
 
 #### Utiliser l'authentification par clé publique pour SSH
