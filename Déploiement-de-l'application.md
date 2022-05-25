@@ -29,5 +29,3 @@ Nous avons donc déployé manuellement le site web sur le VPS en suivant les ét
 - Se rendre dans le dossier /Backend et executer le Dockerfile avec `docker build . -t backend-image`
 - Exécuter l'image du docker avec `docker run --name jaune2backend backend-image`
 
-
-[Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
