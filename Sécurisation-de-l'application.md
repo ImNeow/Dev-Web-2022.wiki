@@ -59,8 +59,9 @@ Les nouvelles mises à jour contiennent souvent des correctifs pour les vulnéra
 Simulation d'une attaque dans le but de détecter les vulnérabilités. Encore une fois par manque de temps, ceci n'a pu être réalisé bien qu'il existe des outils gratuits et open source tels que Owasp Zap ou Arachni qui aurait pu faire l'affaire.
 
 ## Suivi de la sécurisation
-
-[Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]] 
+Au quotidien, il faut vérifier les dossiers modifiés. Il faut également assurer l'organisation des tests de sécurité réguliers.
+Pour cela, une automatisation est nécessaire mais comme déjà dit plus haut, nous n'avons pas eu le temps matériel de nous pencher sérieusement sur la question.  
+Une fois que nous aurons réglé la question de l'automatisation de la surveillance et de la maintenance, il est à décider avec le client dans quelle mesure il est prêt à assumer la continuité du projet car certains d'entre nous sont prêts à assurer ces fonctions mais la période de gratuité arrive à son terme. 
 
 # Cadre légal
 
