@@ -1,25 +1,23 @@
 # Bilan de la web app réalisée
 
-[Etes-vous arrivés au bout du projet?  Chacune des phases a-t'elle été correctement menée à bien?  Le client est-il content?  Et vous?]
-
-
-
-
+À propos du projet, nous avons atteint nos objectifs, aussi bien personnels que collectifs après seulement quelques centaines d'heures passées dessus. Toutes les phases du projet ont été menées à bien malgré quelques problèmes rencontrés lors des tests.  
+  
+Le client est ravi de l'avancée du projet mais nous attendons toujours sa base de données afin de finaliser ce projet et de pouvoir le déployer entièrement.  
 
 
 ## Points fort du projet
-
-[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]
-
+  
+- Réalisation particulièrement qualitative
 - La plupart du projet a été réalisé avec les membres du groupe lors de sessions de groupe.
-- Les animations du site web ,souhaitées par le client, ont été réalisées dans les temps.
-
+- Les animations du site web ,souhaitées par le client, ont été réalisées dans les temps et sont particulièrement qualitatives.
 
 
 
 # Collaboration
 
-[Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]
+- Notre utilisation de Github Project n'est pas optimale, l'utilisation d'Issues pour l'automatiser est une meilleure manière de faire.
+- Clockify nous a permis de se rendre compte de la charge de travail investi dans ce projet.
+- Teams est un bon outil pour planifier des réunions et enregistrer celles-ci pour ceux qui sont absents.
 
 ## Bilan de l'organisation du groupe
 Organisation très structurée avec deux réunions par semaine à des jours prédéfinis, ainsi qu'une augmentation de celles-ci pendant les vacances de Pâques (à raison d'une tous les deux jours).
@@ -42,11 +40,11 @@ Son utilisation est très ergonomique de part son système de _DragandDrop_ inte
 | Réunion Client|         6 h 00     |        6 h 00   |       6 h 00  |     6 h 00   |
 | Apprentissage |          4 h 39  |       14 h 18 |      35 h 45       |    15 h 34 |
 | Coaching      |        20 h 00     |       20 h 00   |      20 h 00  |    20 h 00   |
-| Implem US     |         32 h 11  |      41 h 27  |       59 h 02      |   51 h 31  |
-| **Total**     |   **74 h**      |**98 h 10**    |   **153 h 30**   |  **142 h** |
+| Implem US     |         32 h 51  |      51 h 27  |       76 h 52      |   70 h 36  |
+| **Total**     |   **80 h 22**      |**111 h 10**    |   **175 h 32**   |  **163 h 10** |
   
   
-Heures Total du Groupe : **467 h 40**  
+Heures Total du Groupe : **510h 02**  
   
 ### Analyse réflexive  
 
