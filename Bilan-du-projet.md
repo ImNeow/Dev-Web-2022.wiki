@@ -44,7 +44,7 @@ Son utilisation est très ergonomique de part son système de _DragandDrop_ inte
 | **Total**     |   **80 h 22**      |**112 h 10**    |   **175 h 32**   |  **164 h 10** |
   
   
-Heures Total du Groupe : **510h 02**  
+Heures Total du Groupe : **512h 02**  
   
 ### Analyse réflexive  
 
