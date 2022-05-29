@@ -16,6 +16,9 @@ C'est une attaque informatique qui consiste à exploiter une faille d'un site we
 - DDoS (Distributed Denial of Service)
 Le but d'une attaque de type DDos est de rendre indisponible un service en submergeant toute la bande passante afin d'empêcher les utilisateurs de l'utiliser.
 
+- Mitm (Man In The Middle)
+Une tierce personne accède aux communications entre deux autres sans qu'elles ne s'en rendent compte. L'attaquant a dès lors la possibilité de lire mais aussi de modifier les messages.
+
 - Spear phisphing
 Il s’agit d’envoyer des emails fortement personnalisés pour inciter un utilisateur à partager des informations personnelles, comme des identifiants à l'aide d'un lien URL vers un formulaire Web.
 
@@ -38,9 +41,6 @@ Le reverse Proxy, placé entre le serveur et Internet, protège le serveur d'une
 #### Pare-feu
 Le pare-feu annalyse spécifiquement le trafic Web et bloque toute tentative d'exploitation de vulnérabilités. Il fonctionne à la fois comme un antivirus et comme un antimalware. Nous avons installé UFW car il est extrêmement simple et rapide à installer.
 
-#### AntiVirus :
-Pour contrer les virus et autres logiciels malveillants, il faut envisager l'installation d'un antivirus complet de nouvelle génération.
-
 #### Changer le port SSH
 En définissant un port différent (22 par défaut), on minimise le risque d'accès non désiré.
 
@@ -51,6 +51,9 @@ Les mots de passe sont suffisamment sécurisés et le nombre de personnes ayant 
 
 #### Sécurisation du site en mettant en place https
 Bien que la mise en place d'https ne soit pas très compliquée, il nous faut néanmoins un nom de domaine afin d'obtenir les certificats requis.
+
+#### AntiVirus :
+Pour contrer les virus et autres logiciels malveillants, il faut envisager l'installation d'un antivirus complet de nouvelle génération. À voir avec ce qui est déjà mis en place avec le serveur actuel du client.
 
 #### Mettre à jour le serveur régulièrement
 Les nouvelles mises à jour contiennent souvent des correctifs pour les vulnérabilités identifiées dans les versions précédentes ainsi que des nouvelles fonctionnalités et améliorations de sécurité. Il était prévu d'automatiser la mise à jour régulière du serveur mais par manque de temps, cela n'a pu être réalisé.
@@ -121,3 +124,4 @@ https://www.lesassisesdelacybersecurite.com/Le-blog/Glossaire/Defiguration-Defac
 https://github.com/CardinPatson/SysAdmin/wiki
 https://www.journaldunet.com/solutions/dsi/1493351-cinq-bonnes-pratiques-pour-securiser-son-site-web/
 https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-ufw-on-ubuntu-20-04-fr
+https://fr.wikipedia.org/wiki/Attaque_de_l%27homme_du_milieu
